@@ -116,7 +116,7 @@ This combination has not been tested.
 
 ### Relay current limit
 
-R925 and R926 (26.1k each, in series) set the limit to about 0.26 A. This suits a coil of about 80 ohms, which draws about 0.18 A at 14 V.
+R925 and R926 (26.1k each, in series) set the limit to about 0.26 A. This suits a coil of about 80 ohms, which draws about 0.18 A at 14 V. D901 and D922 share the relay current, because each is rated for 0.2 A.
 
 ## Before ordering
 

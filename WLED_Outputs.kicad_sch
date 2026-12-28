@@ -2259,6 +2259,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "*"
+		(exclude_from_sim no)
+		(at 241.3 103.505 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0206f2d-4e1d-4bde-94d8-39dded21de3a")
+	)
+	(text "* 2 diodes in parallel to share the relay current without adding a unique part to the BOM"
+		(exclude_from_sim no)
+		(at 238.76 99.06 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify top)
+		)
+		(uuid "0d546ec9-d466-40a1-8e23-c029d8e13fd8")
+	)
 	(text "-- Relay-Pin86 ->"
 		(exclude_from_sim no)
 		(at 254 109.22 0)
@@ -2280,6 +2302,18 @@
 			(justify left)
 		)
 		(uuid "9d5a494a-5efe-4b43-99ed-d8fb148bc1a6")
+	)
+	(junction
+		(at 246.38 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6ae14a6-205b-46aa-92d8-102199ff516a")
+	)
+	(junction
+		(at 231.14 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b950d863-9567-4e08-8ae8-6387a6cb9395")
 	)
 	(junction
 		(at 210.82 81.28)
@@ -2867,6 +2901,66 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 109.22) (xy 248.92 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccec1c73-e993-4ae9-8903-fc7cc74d7a37")
+	)
+	(wire
+		(pts
+			(xy 231.14 109.22) (xy 233.68 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45d84121-cd63-4ec0-9fc7-cf06328f9d23")
+	)
+	(wire
+		(pts
+			(xy 246.38 104.14) (xy 246.38 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "010c27e8-1173-442d-9ef9-643bb9283300")
+	)
+	(wire
+		(pts
+			(xy 241.3 104.14) (xy 246.38 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d64352e-9312-4b7d-b03c-a4dd37e94d8f")
+	)
+	(wire
+		(pts
+			(xy 231.14 104.14) (xy 231.14 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c555b5d-700b-4713-9a49-0664da81d93c")
+	)
+	(wire
+		(pts
+			(xy 231.14 104.14) (xy 236.22 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b41936d-2e37-4908-8659-e794b32e4cdf")
+	)
+	(wire
+		(pts
 			(xy 116.84 177.8) (xy 121.92 177.8)
 		)
 		(stroke
@@ -2977,7 +3071,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 109.22) (xy 233.68 109.22)
+			(xy 220.98 109.22) (xy 231.14 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5177,7 +5271,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 109.22) (xy 248.92 109.22)
+			(xy 243.84 109.22) (xy 246.38 109.22)
 		)
 		(stroke
 			(width 0)
@@ -7297,6 +7391,149 @@
 			(project "ESP32-S3_WLED_UnderGlow_Hat"
 				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12"
 					(reference "D901")
+					(unit 1)
+				)
+			)
+			(project "Combined"
+				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12"
+					(reference "D?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PersonalSchematicSymbolLibrary:D_Schottky_Small_Filled")
+		(at 238.76 104.14 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97fbca55-3eb4-444a-8ab2-5677b97feb30")
+		(property "Reference" "D922"
+			(at 238.76 102.235 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "PMEG4002ESFYL"
+			(at 236.22 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "My Package_Leadless:DFN0603-2"
+			(at 238.76 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode, small symbol, filled shape"
+			(at 238.76 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia USA Inc."
+			(at 238.76 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "PMEG4002ESFYL"
+			(at 238.76 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22435168"
+			(at 238.76 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/nexperia-usa-inc/PMEG4002ESFYL/5395786"
+			(at 238.76 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Nexperia/PMEG4002ESFYL?qs=Yna0arPQ0CSta5CQy4fS5A%3D%3D"
+			(at 238.76 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84402cf4-e69f-49b4-84fd-0d1f71ec17b9")
+		)
+		(pin "2"
+			(uuid "fdb248e7-c1f2-46e9-84fb-202632a9026c")
+		)
+		(instances
+			(project "ESP32-S3_WLED_UnderGlow_Hat"
+				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12"
+					(reference "D922")
 					(unit 1)
 				)
 			)
