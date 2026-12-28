@@ -6706,7 +6706,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 0 1 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6758,7 +6758,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6771,7 +6771,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6784,7 +6784,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6797,7 +6797,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7223,7 +7223,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 0 1 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7275,7 +7275,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7288,7 +7288,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7301,7 +7301,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7314,7 +7314,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8847,7 +8847,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 0 1 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8899,7 +8899,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8912,7 +8912,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8925,7 +8925,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8938,7 +8938,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22759,7 +22759,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 0 1 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22811,7 +22811,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22824,7 +22824,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22837,7 +22837,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22850,7 +22850,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")

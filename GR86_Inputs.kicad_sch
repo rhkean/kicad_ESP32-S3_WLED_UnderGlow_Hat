@@ -3827,7 +3827,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 190.5 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +3881,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 190.5 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -3892,7 +3892,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 190.5 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -3903,7 +3903,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 190.5 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -3914,7 +3914,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 190.5 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -3968,7 +3968,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 190.5 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4022,7 +4022,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 190.5 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -4033,7 +4033,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 190.5 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -4044,7 +4044,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 190.5 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -4055,7 +4055,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 190.5 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -4193,7 +4193,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 190.5 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4247,7 +4247,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 190.5 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -4258,7 +4258,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 190.5 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -4269,7 +4269,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 190.5 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -4280,7 +4280,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 190.5 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -7403,7 +7403,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "5k1"
 			(at 190.5 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7457,7 +7457,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 190.5 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -7468,7 +7468,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226514"
+		(property "LCSC" "C226588"
 			(at 190.5 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -7479,7 +7479,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 190.5 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -7490,7 +7490,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 190.5 48.26 90)
 			(hide yes)
 			(show_name no)
