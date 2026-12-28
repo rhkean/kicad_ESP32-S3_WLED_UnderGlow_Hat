@@ -49,6 +49,7 @@ Both are side-entry, 2-row JST ZPD connectors with a 1.5 mm pitch. The design al
 | 11 | Battery +12 V in | | 12 | GND |
 | 13 | Battery +12 V in | | 14 | GND |
 
+- **Audio level:** designed for a 2.2 Vpp (0.78 Vrms) RCA line-level source. Up to about 4.6 Vpp (1.6 Vrms) should also work, but is not tested; louder signals clip. **Do not connect speaker outputs.**
 - **Audio ground:** connect it only to the audio source, not to the car's ground. It joins the main ground at a single point on the board (NT801).
 - **Relay return:** wire it to pin 2, not to another ground. See [GND0](#gnd0).
 
