@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.0
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.0,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 2,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -70,16 +86,7 @@
           "width": 0.1295
         }
       ],
-      "drc_exclusions": [
-        [
-          "lib_footprint_mismatch|170900000|115842300|083ea453-ff0d-4eaa-acb8-c33ea9e692a4|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|175800000|113500000|79a0d0ba-9069-4cf4-9782-c21b97b7fb36|00000000-0000-0000-0000-000000000000",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -136,12 +143,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "error",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
-        "tuning_profile_track_geometries": "ignore",
+        "tuning_profile_track_geometries": "error",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -181,6 +188,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -192,6 +200,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -203,6 +212,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -299,7 +309,28 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "same_local_global_label|1727200|228600|060f9843-6c2d-4744-9569-fc5f2f11e931|1024054b-8028-4a64-a688-4c5159d004b1|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058",
+        "Intentional: the power symbol and the label are the same net"
+      ],
+      [
+        "same_local_global_label|1727200|939800|1a71f376-97c2-48b9-aa19-f21dd16ee2ae|01fa64a9-5270-42e0-a50c-ef54a14d5c4f|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058",
+        "Intentional: the power symbol and the label are the same net"
+      ],
+      [
+        "same_local_global_label|1803400|228600|79b94f2e-d672-44c2-92e6-be5181f733ed|50dea66a-3d4e-4dcd-b0a0-753636ce2c2c|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058",
+        "Intentional: the power symbol and the label are the same net"
+      ],
+      [
+        "same_local_global_label|1981200|685800|d2f2f23a-2a72-4fbc-8237-4994e02f7757|06354236-2f55-4e65-a3e4-cd8c6ace92b3|/67f7b1e1-e87f-421a-8424-bb26889ab157|/67f7b1e1-e87f-421a-8424-bb26889ab157|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/77f6063a-646a-4e08-8e02-8fbdc258c134",
+        "Intentional: the power symbol and the label are the same net"
+      ],
+      [
+        "same_local_global_label|2616200|609600|192b0f26-5e7b-4993-b62b-12fd2fea5bde|3d030b15-cb97-4e17-91f9-af010a11a4a6|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/8aaf86e6-b9c9-461a-bd22-c6804fd1aa12|/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058",
+        "Intentional: the power symbol and the label are the same net"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -509,6 +540,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -573,6 +605,7 @@
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
+        "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2,
         "wire_width": 6
@@ -583,14 +616,16 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgb(0, 194, 194)",
-        "track_width": 0.15
+        "track_width": 0.15,
+        "tuning_profile": ""
       },
       {
         "clearance": 0.25,
         "name": "GND1",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)"
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       },
       {
         "clearance": 0.125,
@@ -599,7 +634,8 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgb(255, 0, 255)",
-        "track_width": 0.1326
+        "track_width": 0.1326,
+        "tuning_profile": ""
       },
       {
         "clearance": 0.3885,
@@ -610,14 +646,15 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgb(0, 255, 0)",
-        "track_width": 0.1118
+        "track_width": 0.1118,
+        "tuning_profile": ""
       }
     ],
     "meta": {
-      "version": 4
+      "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "USB_DP",
@@ -858,16 +895,16 @@
       {
         "filename": "ESP32-S3_WLED_UnderGlow_Hat.kicad_sch",
         "name": "ESP32-S3_WLED_UnderGlow_Hat",
-        "uuid": "a0df6d19-b1d5-4373-a5d2-1ea7f9c22c8b"
+        "uuid": "67f7b1e1-e87f-421a-8424-bb26889ab157"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C919",
     "variants": []
   },
   "sheets": [
     [
       "67f7b1e1-e87f-421a-8424-bb26889ab157",
-      "Root"
+      "ESP32-S3_WLED_UnderGlow_Hat"
     ],
     [
       "a04a4bdb-30b7-44d7-ac1c-f847f02e7058",
@@ -879,11 +916,15 @@
     ],
     [
       "77f6063a-646a-4e08-8e02-8fbdc258c134",
-      "GR86 Inputs"
+      "Audio Input"
     ],
     [
       "8aaf86e6-b9c9-461a-bd22-c6804fd1aa12",
       "WLED Outputs"
+    ],
+    [
+      "17fb25f0-e4cf-5ec2-8edf-0947650bb584",
+      "Dome Input"
     ]
   ],
   "text_variables": {},

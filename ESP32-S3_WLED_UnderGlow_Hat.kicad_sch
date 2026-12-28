@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "67f7b1e1-e87f-421a-8424-bb26889ab157")
 	(paper "A4")
 	(title_block
@@ -12,7 +12,7 @@
 	)
 	(lib_symbols
 		(symbol "power:+3V3"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -23,17 +23,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "+3V3"
 				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -42,38 +48,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"+3V3\""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "+3V3_0_1"
@@ -118,7 +132,7 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -137,7 +151,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:GND"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -148,17 +162,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GND"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -167,38 +187,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "GND_0_1"
@@ -219,7 +247,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -238,7 +266,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:GNDREF"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -249,17 +277,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GNDREF"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -268,38 +302,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "GNDREF_0_1"
@@ -356,7 +398,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -375,7 +417,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:PWR_FLAG"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -386,17 +428,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#FLG"
 				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "PWR_FLAG"
 				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -405,45 +453,53 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Special symbol for telling ERC where power comes from"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "flag power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "PWR_FLAG_0_0"
 				(pin power_out line
 					(at 0 0 90)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -840,10 +896,6 @@
 		(uuid "12d905cf-494f-4116-af38-5441bc0f6d06")
 	)
 	(no_connect
-		(at 119.38 91.44)
-		(uuid "01d68984-5e24-401f-bce8-7c49d9954c5e")
-	)
-	(no_connect
 		(at 132.08 91.44)
 		(uuid "08446524-9f4b-4fbf-9eaf-3c21548ef3cc")
 	)
@@ -852,16 +904,8 @@
 		(uuid "222d2221-fc04-4313-a3e5-6fa9d54f9406")
 	)
 	(no_connect
-		(at 114.3 91.44)
-		(uuid "2c45784b-97fc-40dd-ac85-c23f56658be8")
-	)
-	(no_connect
 		(at 104.14 91.44)
 		(uuid "3b83bfa3-2379-4aae-89bb-2b125072ae6f")
-	)
-	(no_connect
-		(at 116.84 91.44)
-		(uuid "47ba2e98-65db-41a8-9e0e-1fa7abd6d767")
 	)
 	(no_connect
 		(at 81.28 104.14)
@@ -872,24 +916,12 @@
 		(uuid "626d6bfb-c700-4261-9f74-a452786e2df2")
 	)
 	(no_connect
-		(at 129.54 91.44)
-		(uuid "6cc3b59f-51bd-473e-a395-9b0081a24e79")
-	)
-	(no_connect
 		(at 81.28 111.76)
 		(uuid "7033f079-fdd3-421e-b297-3019fe337ff2")
 	)
 	(no_connect
 		(at 142.24 91.44)
 		(uuid "770abf5c-b0b2-457d-9412-05b829af4d76")
-	)
-	(no_connect
-		(at 121.92 91.44)
-		(uuid "782e4912-946a-4603-a54a-44995e3fce8d")
-	)
-	(no_connect
-		(at 111.76 91.44)
-		(uuid "88b56d7e-dbad-4ef5-8791-641037f30cce")
 	)
 	(no_connect
 		(at 167.64 91.44)
@@ -934,10 +966,6 @@
 	(no_connect
 		(at 144.78 91.44)
 		(uuid "e9a8143b-0ef0-4113-b7e7-2fdaeeb5d471")
-	)
-	(no_connect
-		(at 109.22 91.44)
-		(uuid "f071b64a-143c-4495-bcf9-6dc5918f4f7b")
 	)
 	(no_connect
 		(at 139.7 91.44)
@@ -1091,55 +1119,67 @@
 		(lib_id "power:GNDREF")
 		(at 208.28 93.98 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32e10946-5c2c-4ba2-8778-d534f2631298")
 		(property "Reference" "#PWR0103"
 			(at 208.28 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND0"
 			(at 208.28 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 208.28 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 208.28 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
 			(at 208.28 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1158,55 +1198,67 @@
 		(lib_id "power:GND")
 		(at 203.2 93.98 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a9f05c3-ff6b-46ca-9f61-984b858d1d10")
 		(property "Reference" "#PWR01"
 			(at 203.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 203.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 203.2 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 203.2 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 203.2 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1225,22 +1277,28 @@
 		(lib_id "power:+3V3")
 		(at 198.12 68.58 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ea26b2e-8390-43fb-bb6c-57c5b59d3e5d")
 		(property "Reference" "#PWR0102"
 			(at 198.12 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "+3V3"
 			(at 198.12 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -1249,29 +1307,35 @@
 		)
 		(property "Footprint" ""
 			(at 198.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 198.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 198.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1290,22 +1354,28 @@
 		(lib_id "power:+3V3")
 		(at 203.2 68.58 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d89e3fa2-d378-4678-9d21-d922502cb753")
 		(property "Reference" "#PWR0101"
 			(at 203.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "+5V_{FUSED}"
 			(at 203.2 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -1314,29 +1384,35 @@
 		)
 		(property "Footprint" ""
 			(at 203.2 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 203.2 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 203.2 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1355,55 +1431,67 @@
 		(lib_id "power:PWR_FLAG")
 		(at 208.28 91.44 180)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de1e6d5b-1189-4649-bc78-52c74527506a")
 		(property "Reference" "#FLG0101"
 			(at 208.28 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND0"
 			(at 208.28 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 208.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1422,55 +1510,67 @@
 		(lib_id "power:PWR_FLAG")
 		(at 203.2 91.44 180)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1f05cf0-eaa4-4ddb-adf0-63e6352f5f90")
 		(property "Reference" "#FLG0102"
 			(at 203.2 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 203.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 203.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 203.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 203.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1498,11 +1598,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "a04a4bdb-30b7-44d7-ac1c-f847f02e7058")
 		(property "Sheetname" "IO_Board"
 			(at 81.28 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1511,7 +1613,9 @@
 			)
 		)
 		(property "Sheetfile" "IO_Board.kicad_sch"
-			(at 81.28 122.5046 0)
+			(at 81.28 122.505 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1521,7 +1625,7 @@
 		)
 		(pin "+5V_{FUSED}" input
 			(at 180.34 91.44 90)
-			(uuid "9ee5733f-3894-49c2-b5ad-e60d01d98b06")
+			(uuid "4316d438-52c4-4b87-8803-7d9a6680d110")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1531,7 +1635,7 @@
 		)
 		(pin "+3V3" input
 			(at 177.8 91.44 90)
-			(uuid "64f59c0e-98ef-4cd0-b9f1-1fe295921ad9")
+			(uuid "ff716f21-fdae-4345-95a8-f8c1ba7d7233")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1541,7 +1645,7 @@
 		)
 		(pin "~{Reset Node}" output
 			(at 81.28 111.76 180)
-			(uuid "0df07b9b-8444-4b73-8a93-8dfec99e23da")
+			(uuid "53235863-5aba-4192-b051-dc21b5a7ad33")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1549,9 +1653,9 @@
 				(justify left)
 			)
 		)
-		(pin "WD" bidirectional
+		(pin "EN_{RLY}" bidirectional
 			(at 81.28 104.14 180)
-			(uuid "53a1850a-79a6-4280-a536-044ea5819d0a")
+			(uuid "bdbca7db-7236-4f0d-a4da-d9d6f1425d69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1559,9 +1663,9 @@
 				(justify left)
 			)
 		)
-		(pin "~{Wake}" bidirectional
+		(pin "CAN_STB" bidirectional
 			(at 81.28 99.06 180)
-			(uuid "7e699f6f-5aac-4c30-9e08-abd9c93cca58")
+			(uuid "7c03ce84-7f03-4a54-b9b7-2ab166414ef2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1569,9 +1673,9 @@
 				(justify left)
 			)
 		)
-		(pin "~{CS_{CAN}}" bidirectional
+		(pin "CAN_TX" bidirectional
 			(at 81.28 96.52 180)
-			(uuid "01d9ff2c-183e-4294-b32d-67790c721e15")
+			(uuid "23e4b707-759f-4fb9-aad7-fda4651fb20e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1581,7 +1685,7 @@
 		)
 		(pin "~{FLT_{GBL}}" bidirectional
 			(at 104.14 91.44 90)
-			(uuid "fec6fbaa-240c-4740-9b76-069d93714b69")
+			(uuid "b10a089e-4e5b-412d-bf8f-52f069cf0ee9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1589,9 +1693,9 @@
 				(justify right)
 			)
 		)
-		(pin "~{CS_{HSS}}" bidirectional
+		(pin "CAN_RX" bidirectional
 			(at 81.28 93.98 180)
-			(uuid "ab59dd40-f191-4eff-81d3-c55c4020a3ed")
+			(uuid "7b27e3de-07d7-4a26-9207-6b9a54768f33")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1599,69 +1703,9 @@
 				(justify left)
 			)
 		)
-		(pin "Reverse" bidirectional
+		(pin "EN_{Vsw}" bidirectional
 			(at 106.68 91.44 90)
-			(uuid "924ccd94-4710-4309-8745-be66c9e095e1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FSPI_{HD}" bidirectional
-			(at 109.22 91.44 90)
-			(uuid "0a18a82a-57e4-4112-a405-8ceb34f57335")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{FSPI_{CS0}}" bidirectional
-			(at 111.76 91.44 90)
-			(uuid "5c0d7ab0-dd39-4c33-8ff8-f47b92ed4807")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FSPI_{MOSI}" bidirectional
-			(at 114.3 91.44 90)
-			(uuid "dbf18bc6-3b12-457a-91d2-f4e02aac390b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FSPI_{CLK}" bidirectional
-			(at 116.84 91.44 90)
-			(uuid "601f358d-df75-46ff-ad6f-ea81cbd51a72")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FSPI_{MISO}" bidirectional
-			(at 119.38 91.44 90)
-			(uuid "afae03b0-88b2-4fe3-9b10-3fea533bb0d9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FSPI_{WP}" bidirectional
-			(at 121.92 91.44 90)
-			(uuid "aed5d6d8-dbd6-4c33-8d30-277e7286a8fc")
+			(uuid "e8e419ab-bd99-4ca7-aa77-b868e89cf348")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1671,7 +1715,7 @@
 		)
 		(pin "~{Dome}" bidirectional
 			(at 127 91.44 90)
-			(uuid "1d8032b0-6f09-4cea-ab1a-4f46f83bd112")
+			(uuid "29faf9a2-8225-42f7-a650-c4afad61cdc2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1679,19 +1723,9 @@
 				(justify right)
 			)
 		)
-		(pin "Brake" bidirectional
-			(at 129.54 91.44 90)
-			(uuid "8805c391-f7db-41fd-9a69-9280676e0b2c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LTurn" bidirectional
+		(pin "LED7" bidirectional
 			(at 132.08 91.44 90)
-			(uuid "c5ec55dc-6b45-435e-bca6-0f1527090c14")
+			(uuid "aa6c2583-facc-492b-87b5-52264ffcc531")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1699,9 +1733,9 @@
 				(justify right)
 			)
 		)
-		(pin "RTurn" bidirectional
+		(pin "LED8" bidirectional
 			(at 134.62 91.44 90)
-			(uuid "d83701a7-5a9c-442a-81cd-2dc6b790421b")
+			(uuid "9f3f8bbe-b75f-48d0-a3aa-cd17c88ab6a5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1711,7 +1745,7 @@
 		)
 		(pin "I^{2}S_{SD}" bidirectional
 			(at 137.16 91.44 90)
-			(uuid "707521de-9381-451e-a163-446bcb808984")
+			(uuid "edd075c8-ac3d-481e-ad95-c764be7d7e4c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1721,7 +1755,7 @@
 		)
 		(pin "LED6" bidirectional
 			(at 139.7 91.44 90)
-			(uuid "1627f0ac-efda-44d1-ae4d-5f9580d200b9")
+			(uuid "50182fdf-074e-48b4-be36-e50321c160ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1731,7 +1765,7 @@
 		)
 		(pin "I^{2}S_{MCLK}" bidirectional
 			(at 142.24 91.44 90)
-			(uuid "d3400b0a-51dc-4037-b1cd-8b9c67573621")
+			(uuid "2f8bd9fe-1506-4319-91ae-561557f7f408")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1741,7 +1775,7 @@
 		)
 		(pin "LED4" bidirectional
 			(at 144.78 91.44 90)
-			(uuid "f76d500e-a9dc-4ed7-89bc-8e39770383c5")
+			(uuid "70d443c2-28de-4c1c-b7a1-bbe9322a4f19")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1751,7 +1785,7 @@
 		)
 		(pin "LED5" bidirectional
 			(at 149.86 91.44 90)
-			(uuid "159bc19e-945c-4b68-9a18-69feed7bc567")
+			(uuid "8d7c7f1d-6937-4b2f-af6e-cd79273d12b8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1761,7 +1795,7 @@
 		)
 		(pin "LED3" bidirectional
 			(at 152.4 91.44 90)
-			(uuid "03ee263a-9005-49a4-b88c-b841a375ae9a")
+			(uuid "a0368dfc-3d57-45a4-bec5-651f1bdcf2da")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1771,7 +1805,7 @@
 		)
 		(pin "LED2" bidirectional
 			(at 154.94 91.44 90)
-			(uuid "83929ae8-04dd-4c7e-a74e-1f5d8e9da123")
+			(uuid "dd159b29-aec7-4444-8408-a280c0bbe30e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1781,7 +1815,7 @@
 		)
 		(pin "LED1" bidirectional
 			(at 157.48 91.44 90)
-			(uuid "4616797c-32e7-49ff-9491-15da838bd7bc")
+			(uuid "5e14f232-e7ac-4ab3-b615-b13e9428619c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1791,7 +1825,7 @@
 		)
 		(pin "I^{2}S_{SCK}" bidirectional
 			(at 165.1 91.44 90)
-			(uuid "11548f9d-70ef-416b-8e45-4aa41a962746")
+			(uuid "e3b4cccd-76d3-4be3-8f82-5b3dc7cc89b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1801,7 +1835,7 @@
 		)
 		(pin "I^{2}S_{WS}" bidirectional
 			(at 167.64 91.44 90)
-			(uuid "a95811f5-0f7e-4eb4-9989-3b6699f18b37")
+			(uuid "82c0fb5d-b130-4507-8445-67b5426abfa1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1811,7 +1845,7 @@
 		)
 		(pin "GND" input
 			(at 185.42 91.44 90)
-			(uuid "707ee1e9-39fa-40ba-9edd-1fbd2117c717")
+			(uuid "82b07f0a-bfa7-4a44-a01e-23ebfba5bea3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1821,7 +1855,7 @@
 		)
 		(pin "RLY-" bidirectional
 			(at 175.26 91.44 90)
-			(uuid "4cb934f7-12ad-4d09-8d5e-fd635e30b00d")
+			(uuid "cb84dfbb-19d5-4b13-97b7-40eeeea5360b")
 			(effects
 				(font
 					(size 1.27 1.27)
