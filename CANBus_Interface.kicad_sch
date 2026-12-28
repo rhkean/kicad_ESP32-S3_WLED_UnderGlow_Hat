@@ -1,256 +1,10 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "ccc423c8-0891-481a-8d4b-bf8d19a30d11")
 	(paper "A4")
 	(lib_symbols
-		(symbol "74xxx1Gyy:74LVC1G125"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 1.27 2.54 0)
-				(effects
-					(font
-						(size 0.889 0.889)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "74LVC1G125"
-				(at 1.27 -2.54 0)
-				(effects
-					(font
-						(size 0.889 0.889)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 3.81 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Buffer, 3-State"
-				(at 7.62 -12.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "74LVC1G125_1_0"
-				(polyline
-					(pts
-						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at 0 -5.08 90)
-					(length 3.175)
-					(name "OE"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74LVC1G125_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 1.27)
-					(name "A"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 2.54 270)
-					(length 0)
-					(name "VCC"
-						(effects
-							(font
-								(size 0.9144 0.9144)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -2.54 90)
-					(length 0)
-					(name "GND"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-				)
-				(pin tri_state line
-					(at 5.08 0 180)
-					(length 1.27)
-					(name "Y"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 0.889 0.889)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74LVC1G125_1_2"
-				(pin input inverted
-					(at -7.62 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -1.27 2.54 270)
-					(length 0)
-					(hide yes)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -1.27 -2.54 90)
-					(length 0)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin tri_state inverted
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Y"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -262,8 +16,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "C"
 				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -273,6 +31,8 @@
 			)
 			(property "Value" "C_Small"
 				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -282,47 +42,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "capacitor cap"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "C_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "C_Small_0_1"
@@ -343,7 +113,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -355,7 +125,7 @@
 				(pin passive line
 					(at 0 2.54 270)
 					(length 2.032)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -373,7 +143,7 @@
 				(pin passive line
 					(at 0 -2.54 90)
 					(length 2.032)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -391,96 +161,170 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
+		(symbol "My Interface - Automotive:TCAN3403-Q1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "R"
-				(at 0 0 90)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-				)
-			)
-			(property "Value" "R_Small"
-				(at 1.778 0 90)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "Footprint" ""
+			(property "Value" "TCAN3403-Q1"
+				(at 3.81 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Personal_FootprintLibrary:VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm"
+				(at 3.81 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/tcan3403-q1"
+				(at 3.81 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" "Automotive 3.3V CAN FD transceiver, standby with bus wake-up, VIO, ±58V bus fault, VSON-8 (DRB) 3x3mm"
+				(at 3.81 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 3.81 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Manufacturer Part Number" "TCAN3403DRBRQ1"
+				(at 3.81 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "LCSC" "C32921356"
+				(at 3.81 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/TCAN3403DRBRQ1/24421036"
+				(at 3.81 -27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Distributor Link 2" "https://www.mouser.com/c/?q=TCAN3403DRBRQ1"
+				(at 3.81 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ki_keywords" "CAN CAN-FD Transceiver Standby Wake"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "ki_fp_filters" "*VSON*1EP*3x3mm*P0.65mm*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Description" "Resistor, small symbol"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_Small_0_1"
+			(symbol "TCAN3403-Q1_0_1"
 				(rectangle
-					(start -0.762 1.778)
-					(end 0.762 -1.778)
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
 					(stroke
-						(width 0.2032)
-						(type default)
+						(width 0)
+						(type solid)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
 			)
-			(symbol "R_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 0.762)
-					(name "~"
+			(symbol "TCAN3403-Q1_1_1"
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "TXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -495,10 +339,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 0.762)
-					(name "~"
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -513,98 +357,11 @@
 						)
 					)
 				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "My Interface - Automotive:TCAN4550RGY"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -7.62 -22.86 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TCAN4550RGY"
-				(at 2.54 -22.86 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm"
-				(at 7.62 -30.48 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tcan4550.pdf"
-				(at 7.62 -27.94 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "CAN-FD controller with integrated transceiver, 5Mbps, 3.3V to 5V supply, SPI interface, VQFN-20"
-				(at 7.62 -33.02 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "M_CAN"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "*RGY*PVQFN*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TCAN4550RGY_0_1"
-				(rectangle
-					(start -7.62 20.32)
-					(end 7.62 -20.32)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TCAN4550RGY_1_0"
-				(pin output line
-					(at -10.16 -5.08 0)
+				(pin passive line
+					(at 0 -10.16 90)
 					(length 2.54)
-					(name "GPO2"
+					(hide yes)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -619,337 +376,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -10.16 -12.7 0)
-					(length 2.54)
-					(name "OSC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -17.78 0)
-					(length 2.54)
-					(name "RST"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
-					(at -5.08 22.86 270)
+					(at -2.54 10.16 270)
 					(length 2.54)
-					(name "V_{IO}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 22.86 270)
-					(length 2.54)
-					(name "V_{SUP}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -22.86 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -22.86 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 5.08 22.86 270)
-					(length 2.54)
-					(name "V_{CCOUT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 10.16 180)
-					(length 2.54)
-					(name "CANH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "CANL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 -10.16 180)
-					(length 2.54)
-					(name "INH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 -12.7 180)
-					(length 2.54)
-					(name "WAKE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 -17.78 180)
-					(length 2.54)
-					(name "FLTR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TCAN4550RGY_1_1"
-				(pin input line
-					(at -10.16 15.24 0)
-					(length 2.54)
-					(name "SCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 12.7 0)
-					(length 2.54)
-					(name "SDI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -10.16 10.16 0)
-					(length 2.54)
-					(name "SDO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 7.62 0)
-					(length 2.54)
-					(name "~{CS}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "~{INT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "~{WKRQ}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "GPIO1"
+					(name "V_{CC}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -964,17 +394,89 @@
 						)
 					)
 				)
-				(pin input line
-					(at -10.16 -10.16 0)
+				(pin output line
+					(at -10.16 0 0)
 					(length 2.54)
-					(name "OSC1"
+					(name "RXD"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 10.16 270)
+					(length 2.54)
+					(name "V_{IO}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "CANL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "CANH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "STB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -995,18 +497,24 @@
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "+V?"
 				(at 1.27 2.5401 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left)
-					(hide yes)
 				)
 			)
 			(property "Value" "+V"
 				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 0.889 0.889)
@@ -1016,29 +524,35 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "+V (Local)_0_1"
@@ -1099,49 +613,61 @@
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "GND1"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GND"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "GND (Local)_0_0"
@@ -1187,8 +713,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "CMC"
 				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1197,6 +727,8 @@
 			)
 			(property "Value" "CMC 0805"
 				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1205,92 +737,109 @@
 			)
 			(property "Footprint" ""
 				(at 13.97 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_signal_acm2012h-t03_en.pdf"
 				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Description" "Common mode choke, 115mA, 80VDC, 51mH, 3.0 Ohm, ACT1210D-510-2P-TL00"
 				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Manufacturer" "TDK"
 				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Manufacturer Part Number" "ACM2012H-900-2P-T03"
 				(at 5.08 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "LCSC" "C448605"
 				(at 0 -17.78 0)
-				(show_name)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/tdk-corporation/ACM2012H-900-2P-T03/10820106"
 				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/TDK/ACT1210D-510-2P-TL00?qs=t7xnP681wgVhd%2FTE7Ev4%252BA%3D%3D"
 				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "common-mode common mode choke powerline power line filter cmc"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Choke_CommonMode_TDK_ACM0805_1_1"
@@ -1523,24 +1072,6 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 5.08 -2.54 180)
 					(length 2.54)
 					(name "3"
@@ -1558,151 +1089,17 @@
 						)
 					)
 				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PersonalSchematicSymbolLibrary:D_Schottky_Small_Filled"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "D"
-				(at -1.27 2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "D_Schottky_Small_Filled"
-				(at -7.112 -2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Schottky diode, small symbol, filled shape"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_* DSN* DFN*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "D_Schottky_Small_Filled_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0.762) (xy -1.27 1.016) (xy -0.762 1.016) (xy -0.762 -1.016) (xy -0.254 -1.016) (xy -0.254 -0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "D_Schottky_Small_Filled_1_1"
 				(pin passive line
-					(at -2.54 0 0)
-					(length 1.778)
-					(name "K"
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "4"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.778)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1724,8 +1121,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
 				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1734,6 +1135,8 @@
 			)
 			(property "Value" "D_TVS_Small_Filled"
 				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1742,47 +1145,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol, filled shape"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "diode TVS thyrector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_* DFN* DSN*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "D_TVS_Small_Filled_0_1"
@@ -1875,697 +1288,64 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PersonalSchematicSymbolLibrary:D_Zener_Small_Filled"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "D"
-				(at 0 2.286 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Zener_Small_Filled"
-				(at 0 -2.286 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Zener diode, small symbol, filled shape"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_* DSN* DFN*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "D_Zener_Small_Filled_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.762 1.016) (xy -0.762 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.016) (xy -0.762 0) (xy 0.762 -1.016) (xy 0.762 1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0) (xy -0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Zener_Small_Filled_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.778)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.778)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PersonalSchematicSymbolLibrary:Oscillator-TriState-xxxMHz"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Y"
-				(at -5.08 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Oscillator-TriState-xxxMHz"
-				(at 1.27 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
-				(at 17.78 -8.89 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.abracon.com/Oscillators/ASV.pdf"
-				(at -2.54 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "3.3V CMOS SMD Crystal Clock Oscillator, Abracon"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "3.3V CMOS SMD Crystal Clock Oscillator"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Oscillator-TriState-xxxMHz_0_1"
-				(rectangle
-					(start -5.08 5.08)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -0.762) (xy -1.016 -0.762) (xy -1.016 0.762) (xy -0.508 0.762) (xy -0.508 -0.762) (xy 0 -0.762)
-						(xy 0 0.762) (xy 0.508 0.762) (xy 0.508 -0.762) (xy 0.762 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Oscillator-TriState-xxxMHz_1_1"
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "Vdd"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:PWR_FLAG"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-	)
-	(text "* Using the ~{OE} pin as the input of a 74LV1T125\n  here, instead of a 74LV1T04, creates a more\n  efficient inverter since the output is Hi-Z during\n  normal operations, and is only active during\n  RESET. Also, avoids an additional\n  line item on BOM."
-		(exclude_from_sim no)
-		(at 123.19 149.86 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left top)
-		)
-		(uuid "9c297ad3-bf01-47d5-9c66-abe9c36cf7ca")
 	)
 	(junction
-		(at 208.28 129.54)
+		(at 142.24 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0900da75-bc25-4332-b03d-8027d447678c")
+		(uuid "0ee09205-02ce-4257-816b-1860f787b388")
 	)
 	(junction
-		(at 180.34 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d8675bd-abc6-4dfd-9245-b385dbcb7a61")
-	)
-	(junction
-		(at 114.3 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0e033107-6f7c-4b2f-a4df-155754bdabe4")
-	)
-	(junction
-		(at 104.14 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ef35984-b3f2-4d13-ad8b-aab2cebeca46")
-	)
-	(junction
-		(at 162.56 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "267ada62-5ca5-48a3-9485-31649dd2a0c0")
-	)
-	(junction
-		(at 109.22 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "28124524-f032-45fc-9dc3-1d7c82d2547b")
-	)
-	(junction
-		(at 109.22 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2bed3429-6c8d-4c13-9944-66e75a08e9d0")
-	)
-	(junction
-		(at 185.42 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "311c7065-36d1-4ec1-ac75-2dbbfec951a2")
-	)
-	(junction
-		(at 129.54 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37c28a5f-287f-4fc2-a392-70ad88b75eaa")
-	)
-	(junction
-		(at 165.1 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3999dd10-5e26-49bf-8221-b905b79f4125")
-	)
-	(junction
-		(at 175.26 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "443ee44a-633c-463b-9a36-c92c88617c9a")
-	)
-	(junction
-		(at 104.14 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44e78936-6c60-456b-bcfe-ec32ff98fd9d")
-	)
-	(junction
-		(at 147.32 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4737d3d1-becd-434c-a4ec-899dcdb8d9c5")
-	)
-	(junction
-		(at 119.38 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57a4f6cd-1d16-452c-845b-3a56e4dd79eb")
-	)
-	(junction
-		(at 170.18 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "609dac6b-0253-475b-bb88-33a38e5cf55f")
-	)
-	(junction
-		(at 165.1 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "739ac3e3-e153-40e5-b039-b4bcef9a8419")
-	)
-	(junction
-		(at 190.5 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "73ad5825-7d41-4d90-b16c-665c7caf4eb6")
-	)
-	(junction
-		(at 180.34 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "75ddbafc-304e-4dce-b572-a2fe3e241b1f")
-	)
-	(junction
-		(at 175.26 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77b21ac3-e15b-45e8-94cb-849daf9b4eff")
-	)
-	(junction
-		(at 185.42 83.82)
+		(at 185.42 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77bcb90c-f0c8-4c35-aa7f-72dd9ebd75d2")
 	)
 	(junction
-		(at 109.22 157.48)
+		(at 129.54 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7aa89457-d28b-406c-bf0d-c335ffe49091")
+		(uuid "7ab0ed5f-eca2-4db3-a0d2-1febc9203190")
 	)
 	(junction
-		(at 175.26 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "80cf11b1-b2b2-4252-939f-3f6a9a25a198")
-	)
-	(junction
-		(at 134.62 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "853127de-08ab-445a-b442-4979019a787f")
-	)
-	(junction
-		(at 185.42 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8693b1f9-728d-4901-8fad-77e51b989d5a")
-	)
-	(junction
-		(at 114.3 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87245ad0-e197-4a9f-86c7-77317cd913f7")
-	)
-	(junction
-		(at 175.26 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87403163-f81a-4e01-8423-fddbe541a285")
-	)
-	(junction
-		(at 160.02 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8f5ec5d0-fbe2-480e-90a2-d7fac3f4eab9")
-	)
-	(junction
-		(at 162.56 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8ff24e7e-89c2-4eb2-8998-2f8cee9a44e4")
-	)
-	(junction
-		(at 170.18 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94ff1215-df17-41e1-a989-03d502df81fb")
-	)
-	(junction
-		(at 180.34 88.9)
+		(at 180.34 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "997e949c-5a62-424f-903f-a567a5bfa941")
 	)
 	(junction
-		(at 190.5 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b9432d7-63ad-4ad3-8863-45470ca3c013")
-	)
-	(junction
-		(at 182.88 99.06)
+		(at 182.88 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a75a65b2-0d8a-40ec-93ed-e51c33e14b26")
 	)
 	(junction
-		(at 114.3 129.54)
+		(at 134.62 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b0e5fb33-262e-4f90-98dc-81e57ea1fbe9")
-	)
-	(junction
-		(at 198.12 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d11e4154-90d0-4125-966a-ca5cf2013f60")
-	)
-	(junction
-		(at 157.48 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e14ee5c3-3c5b-4196-af50-4abfbeb435a0")
-	)
-	(junction
-		(at 93.98 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4065993-c361-48c9-911c-45bca6fdd612")
-	)
-	(junction
-		(at 167.64 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb4f5a9f-3283-46b9-8af7-4a883421a313")
+		(uuid "bea69f1a-e701-4872-a84d-402ee503387b")
 	)
 	(junction
 		(at 134.62 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f09ceee6-0ba2-4dc5-9bec-d9db1ef1e1ad")
+		(uuid "e740dad6-bb78-445f-b2d0-3c6deff09aa3")
 	)
-	(no_connect
-		(at 157.48 104.14)
-		(uuid "295c6404-2ee4-42db-a926-20cf7a7836e1")
+	(junction
+		(at 144.78 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fad0706d-8a0e-4a31-8bbc-05fdfd32cd4a")
 	)
-	(wire
-		(pts
-			(xy 91.44 96.52) (xy 137.16 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "024d826e-69f2-4a9b-b951-cb05509d4ca9")
+	(junction
+		(at 139.7 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc3cadf6-ef6f-4d3f-8937-3844f63468ea")
 	)
 	(wire
 		(pts
-			(xy 109.22 157.48) (xy 109.22 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0390e874-2b3a-4613-9c41-8ad77ab103f5")
-	)
-	(wire
-		(pts
-			(xy 180.34 60.96) (xy 180.34 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0473184e-604c-49f6-8e15-70cfe5a6a31d")
-	)
-	(wire
-		(pts
-			(xy 180.34 96.52) (xy 180.34 99.06)
+			(xy 180.34 104.14) (xy 180.34 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2575,23 +1355,23 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 55.88) (xy 129.54 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a824400-6717-443f-a030-89436f5bfc23")
-	)
-	(wire
-		(pts
-			(xy 182.88 99.06) (xy 182.88 101.6)
+			(xy 182.88 106.68) (xy 182.88 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0c9b04e1-cfb5-46b8-94b4-c33978a349ba")
+	)
+	(wire
+		(pts
+			(xy 142.24 66.04) (xy 142.24 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f139ce7-a5cc-45b1-8ffc-e77f552b9b18")
 	)
 	(wire
 		(pts
@@ -2605,66 +1385,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 68.58) (xy 180.34 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1523f1eb-82b8-4aeb-b660-83c5d223c5c6")
-	)
-	(wire
-		(pts
-			(xy 208.28 137.16) (xy 208.28 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "173b5caf-f7d4-4553-9f6e-eaea6ecb881b")
-	)
-	(wire
-		(pts
-			(xy 175.26 119.38) (xy 175.26 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1758160a-471f-4e5c-92b2-5a50e1384d9b")
-	)
-	(wire
-		(pts
-			(xy 180.34 106.68) (xy 180.34 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "175f5c8e-a1d0-4fa6-890c-320a7c623dca")
-	)
-	(wire
-		(pts
-			(xy 167.64 60.96) (xy 167.64 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a352bb7-35d3-4721-bb25-68016ed500af")
-	)
-	(wire
-		(pts
-			(xy 157.48 83.82) (xy 162.56 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a433dad-e60f-4d50-b874-21a4e945af83")
-	)
-	(wire
-		(pts
 			(xy 243.84 127) (xy 243.84 132.08)
 		)
 		(stroke
@@ -2675,117 +1395,17 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 142.24) (xy 104.14 142.24)
+			(xy 147.32 104.14) (xy 147.32 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1ce7965a-71c1-4e99-974b-9553c730f23b")
+		(uuid "25ca6d49-9c28-4e0c-9445-0a295d35a538")
 	)
 	(wire
 		(pts
-			(xy 147.32 58.42) (xy 175.26 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d876652-8468-400b-ab0b-14e751b48b0f")
-	)
-	(wire
-		(pts
-			(xy 162.56 60.96) (xy 167.64 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f636591-881c-416f-a290-6df301b804db")
-	)
-	(wire
-		(pts
-			(xy 116.84 147.32) (xy 119.38 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fa8a88a-1639-4524-a3af-13d12f607b49")
-	)
-	(wire
-		(pts
-			(xy 180.34 60.96) (xy 185.42 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20574e47-217e-4a48-9e11-72e17db0c5d4")
-	)
-	(wire
-		(pts
-			(xy 124.46 119.38) (xy 121.92 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "211b7434-4695-4a77-90a6-7836b60b91c1")
-	)
-	(wire
-		(pts
-			(xy 111.76 154.94) (xy 93.98 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "248419b5-b7ea-47ca-b6fe-d8817a4d45aa")
-	)
-	(wire
-		(pts
-			(xy 134.62 60.96) (xy 142.24 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24fb050c-ad24-4a09-a3e9-1ea5bc402718")
-	)
-	(wire
-		(pts
-			(xy 99.06 144.78) (xy 99.06 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2620bfc7-7b56-4050-8689-31ee68dff474")
-	)
-	(wire
-		(pts
-			(xy 119.38 154.94) (xy 119.38 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2661e3fb-4ad8-4d89-ac76-fecffd842a74")
-	)
-	(wire
-		(pts
-			(xy 134.62 68.58) (xy 134.62 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "266a052f-1f7e-4552-9c10-61357129917a")
-	)
-	(wire
-		(pts
-			(xy 180.34 88.9) (xy 180.34 91.44)
+			(xy 180.34 96.52) (xy 180.34 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2795,7 +1415,17 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 83.82) (xy 185.42 91.44)
+			(xy 160.02 93.98) (xy 160.02 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29280aff-db68-4409-85c5-2e160ef541e4")
+	)
+	(wire
+		(pts
+			(xy 185.42 91.44) (xy 185.42 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2805,263 +1435,33 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 60.96) (xy 190.5 63.5)
+			(xy 144.78 71.12) (xy 144.78 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a482733-f3f8-4550-a299-37d6f000468e")
+		(uuid "31a52686-82b1-48d3-8e62-a8edc29e5e3e")
 	)
 	(wire
 		(pts
-			(xy 175.26 71.12) (xy 180.34 71.12)
+			(xy 157.48 93.98) (xy 160.02 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d87f2e7-c07f-4990-b76b-05691e90e3e3")
+		(uuid "33fc7144-26dc-4d5b-8f2f-a0e6266377ab")
 	)
 	(wire
 		(pts
-			(xy 170.18 111.76) (xy 175.26 111.76)
+			(xy 129.54 76.2) (xy 129.54 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2dff73fd-a0bb-44c5-b1ca-a1b3662a7d52")
-	)
-	(wire
-		(pts
-			(xy 137.16 104.14) (xy 124.46 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f3510dd-ce33-41e4-9609-38c1b51855e7")
-	)
-	(wire
-		(pts
-			(xy 185.42 60.96) (xy 190.5 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f35596d-7296-470a-b4af-94d453bf0f95")
-	)
-	(wire
-		(pts
-			(xy 132.08 83.82) (xy 137.16 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f392a3b-302a-4a57-b5f1-f265951f43a3")
-	)
-	(wire
-		(pts
-			(xy 99.06 152.4) (xy 109.22 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31c086c6-8767-48df-9036-2d85e7699788")
-	)
-	(wire
-		(pts
-			(xy 157.48 68.58) (xy 157.48 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31e2ff2e-23ee-4240-bf40-331d2c136c8f")
-	)
-	(wire
-		(pts
-			(xy 208.28 127) (xy 208.28 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36c2f322-a78b-4106-a642-7031912d7fb6")
-	)
-	(wire
-		(pts
-			(xy 167.64 71.12) (xy 162.56 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39b14a34-a4da-4bbd-b8df-93544b75fc9d")
-	)
-	(wire
-		(pts
-			(xy 114.3 93.98) (xy 137.16 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a4a8249-d7ba-4e09-87d4-58e630245aab")
-	)
-	(wire
-		(pts
-			(xy 114.3 109.22) (xy 114.3 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41a346c2-70e0-4a34-ae76-27809112aae0")
-	)
-	(wire
-		(pts
-			(xy 175.26 60.96) (xy 180.34 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "428180a2-a81d-4c19-997a-0329a5d87990")
-	)
-	(wire
-		(pts
-			(xy 157.48 111.76) (xy 160.02 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48d8330f-9775-4743-9220-25a3d9a32b51")
-	)
-	(wire
-		(pts
-			(xy 134.62 71.12) (xy 134.62 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49661d66-2e96-4d10-b4da-9ebe98219c6c")
-	)
-	(wire
-		(pts
-			(xy 129.54 60.96) (xy 129.54 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49ff242b-e6b4-4b28-b9c5-5c578f291627")
-	)
-	(wire
-		(pts
-			(xy 114.3 55.88) (xy 114.3 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ad8c7c0-bfb5-4cd5-afba-69d322e84370")
-	)
-	(wire
-		(pts
-			(xy 124.46 104.14) (xy 124.46 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b412fc1-291a-45be-a3d0-bf47dfdab63b")
-	)
-	(wire
-		(pts
-			(xy 147.32 116.84) (xy 147.32 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d9e9587-cfbe-4f10-8f9d-f13f66e05358")
-	)
-	(wire
-		(pts
-			(xy 160.02 111.76) (xy 160.02 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5443823e-b7b2-4d22-8a9d-26a1accd992d")
-	)
-	(wire
-		(pts
-			(xy 195.58 68.58) (xy 195.58 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55b385d8-e18c-44ab-89d1-5f135791c56e")
-	)
-	(wire
-		(pts
-			(xy 91.44 93.98) (xy 114.3 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bab5478-1f22-4be7-87f9-511ae83585dd")
-	)
-	(wire
-		(pts
-			(xy 91.44 99.06) (xy 93.98 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e982166-fbb1-43c4-9592-6b4adc29c86e")
-	)
-	(wire
-		(pts
-			(xy 175.26 68.58) (xy 175.26 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f2736c2-141c-4c56-8f96-0fd98d15afac")
-	)
-	(wire
-		(pts
-			(xy 109.22 139.7) (xy 109.22 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "601f14d2-22ad-4629-9b0f-f032040d0a06")
-	)
-	(wire
-		(pts
-			(xy 119.38 147.32) (xy 119.38 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "614674ee-6678-4ab7-ab76-c31d358d3dd1")
+		(uuid "44edbdb7-bae5-4056-bc05-bf7d2ba6571c")
 	)
 	(wire
 		(pts
@@ -3071,51 +1471,11 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6303fa23-ae1e-4a0b-9bbd-28cb2f8632bc")
+		(uuid "64557d55-e8dd-4223-984c-a2199f48f661")
 	)
 	(wire
 		(pts
-			(xy 147.32 119.38) (xy 147.32 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64e8a95b-a9ae-4588-a3fc-2683566471ce")
-	)
-	(wire
-		(pts
-			(xy 165.1 111.76) (xy 165.1 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66539dd0-bd46-4c16-b617-7d32c4e235d5")
-	)
-	(wire
-		(pts
-			(xy 93.98 99.06) (xy 93.98 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66ad8833-8a5d-4b66-baa1-33780abb67b2")
-	)
-	(wire
-		(pts
-			(xy 162.56 60.96) (xy 162.56 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6750498e-80de-468c-adaf-b83871eae102")
-	)
-	(wire
-		(pts
-			(xy 182.88 99.06) (xy 185.42 99.06)
+			(xy 182.88 106.68) (xy 185.42 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3125,447 +1485,67 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 55.88) (xy 175.26 58.42)
+			(xy 142.24 71.12) (xy 144.78 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ac4a981-a8dc-47c8-ab5d-9cba88596f63")
+		(uuid "6bf79993-caa0-49fc-ab13-9bcb9d802abc")
 	)
 	(wire
 		(pts
-			(xy 104.14 147.32) (xy 106.68 147.32)
+			(xy 139.7 76.2) (xy 134.62 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f5ffa5d-cfca-4978-b333-de088b84a5ce")
+		(uuid "70435350-b005-4556-91af-2d9882090fd0")
 	)
 	(wire
 		(pts
-			(xy 175.26 121.92) (xy 170.18 121.92)
+			(xy 149.86 71.12) (xy 149.86 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "721c2dcb-3619-4546-aa4c-d9886b644054")
+		(uuid "887de5eb-19ee-451a-8c19-86d22a8fc837")
 	)
 	(wire
 		(pts
-			(xy 170.18 119.38) (xy 170.18 121.92)
+			(xy 157.48 91.44) (xy 162.56 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "724774ab-6bbe-4cab-b1b4-1ef87eb56709")
+		(uuid "8a7cbf04-ab9a-43db-9055-4d9fdb5bc57d")
 	)
 	(wire
 		(pts
-			(xy 109.22 142.24) (xy 109.22 144.78)
+			(xy 134.62 71.12) (xy 139.7 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7a98d507-7001-4b44-ae47-80e22efe1f5a")
+		(uuid "997767e2-a1fd-4f56-8587-b37e11118d21")
 	)
 	(wire
 		(pts
-			(xy 137.16 106.68) (xy 134.62 106.68)
+			(xy 160.02 96.52) (xy 162.56 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7ee71195-cf19-44af-85d4-f5eef4e5a537")
+		(uuid "bcc799f5-94c8-4dbe-ad70-c07d421b6563")
 	)
 	(wire
 		(pts
-			(xy 198.12 116.84) (xy 198.12 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f52ba9e-fd70-4ad8-b1fc-773c76f19533")
-	)
-	(wire
-		(pts
-			(xy 129.54 60.96) (xy 134.62 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "804f05b7-b06f-487b-bde8-4af46e0a51a4")
-	)
-	(wire
-		(pts
-			(xy 106.68 119.38) (xy 104.14 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "806477d4-0d94-4f2d-9325-ae9ddf0cf1db")
-	)
-	(wire
-		(pts
-			(xy 91.44 81.28) (xy 137.16 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82f34045-e077-4087-823d-24b8feed316f")
-	)
-	(wire
-		(pts
-			(xy 175.26 111.76) (xy 175.26 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "839cc843-4795-4d6c-a56e-540dd7c7a1b9")
-	)
-	(wire
-		(pts
-			(xy 175.26 71.12) (xy 175.26 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "860fe42f-00c8-41b8-9ee7-1d053120e181")
-	)
-	(wire
-		(pts
-			(xy 142.24 71.12) (xy 142.24 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8773e45e-e556-4a1c-92ee-b0bcb81241e8")
-	)
-	(wire
-		(pts
-			(xy 134.62 60.96) (xy 134.62 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8eb8240f-742e-472e-b7b2-73e60ae791ad")
-	)
-	(wire
-		(pts
-			(xy 165.1 121.92) (xy 170.18 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f3f1225-bfbf-49b4-8653-0b2223c3cef0")
-	)
-	(wire
-		(pts
-			(xy 104.14 109.22) (xy 99.06 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93374aeb-f779-470d-b57d-cb1cf0568cf1")
-	)
-	(wire
-		(pts
-			(xy 147.32 58.42) (xy 147.32 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96dab54c-5732-4584-b606-73c7ea2719c7")
-	)
-	(wire
-		(pts
-			(xy 99.06 109.22) (xy 99.06 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "978bc7a2-3033-4b4d-8bf1-ab257fdf0a98")
-	)
-	(wire
-		(pts
-			(xy 114.3 68.58) (xy 114.3 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97a06541-e7e1-4d91-8fe8-19af52e686f2")
-	)
-	(wire
-		(pts
-			(xy 165.1 119.38) (xy 165.1 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99068b1e-29a1-47f9-813d-ca338098b581")
-	)
-	(wire
-		(pts
-			(xy 185.42 68.58) (xy 185.42 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a932df8-ef4a-4eb5-8a4e-5fae261dab0c")
-	)
-	(wire
-		(pts
-			(xy 111.76 152.4) (xy 111.76 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e944c50-1efb-460a-b33a-c43be788cae5")
-	)
-	(wire
-		(pts
-			(xy 93.98 99.06) (xy 127 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3a63a0a-ca1a-4c2f-8c5c-3fec3592be9d")
-	)
-	(wire
-		(pts
-			(xy 152.4 71.12) (xy 152.4 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a40d7d22-9cfe-41c0-9cd5-f8d0070e5bc3")
-	)
-	(wire
-		(pts
-			(xy 160.02 119.38) (xy 160.02 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4f487c6-acf4-46c2-b531-b9ba9dac0745")
-	)
-	(wire
-		(pts
-			(xy 190.5 68.58) (xy 190.5 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6a73840-d709-456e-94dc-9097de3060fe")
-	)
-	(wire
-		(pts
-			(xy 198.12 129.54) (xy 208.28 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a74e9e64-5d9d-44d2-ab0d-0cffc694b881")
-	)
-	(wire
-		(pts
-			(xy 91.44 78.74) (xy 137.16 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7effc94-ab5e-4044-be12-0388f9cc38fb")
-	)
-	(wire
-		(pts
-			(xy 195.58 60.96) (xy 195.58 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac13c31c-b121-4b23-b634-d6f3fd4d2b38")
-	)
-	(wire
-		(pts
-			(xy 160.02 111.76) (xy 165.1 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae3e89e4-1ab8-41f8-9b31-0c4b6c26d9e7")
-	)
-	(wire
-		(pts
-			(xy 129.54 68.58) (xy 129.54 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af133bc7-4ecf-4dd4-beb8-aab35b626466")
-	)
-	(wire
-		(pts
-			(xy 198.12 124.46) (xy 198.12 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af58ac11-c6e9-42fc-b97b-dc64839d4d2f")
-	)
-	(wire
-		(pts
-			(xy 137.16 111.76) (xy 129.54 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b11e9e35-c536-4d22-a24a-0dd73295aeb3")
-	)
-	(wire
-		(pts
-			(xy 157.48 60.96) (xy 162.56 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b325dcf3-fa1a-4cfc-bf11-98093b4b1661")
-	)
-	(wire
-		(pts
-			(xy 190.5 60.96) (xy 195.58 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b385f08c-391b-4e97-bd02-ceb4d1d3c930")
-	)
-	(wire
-		(pts
-			(xy 132.08 99.06) (xy 137.16 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b500534a-c0d4-4952-9fb5-009f3fdadca1")
-	)
-	(wire
-		(pts
-			(xy 134.62 119.38) (xy 147.32 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b737c6da-be7a-4dfd-918c-9d5b59078c14")
-	)
-	(wire
-		(pts
-			(xy 167.64 71.12) (xy 167.64 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7b69449-8ea5-493c-94c5-9dbb3ea0232a")
-	)
-	(wire
-		(pts
-			(xy 91.44 83.82) (xy 127 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9037b2c-87ba-4b07-980e-1dc7afa21694")
-	)
-	(wire
-		(pts
-			(xy 160.02 121.92) (xy 165.1 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb16c74d-1c1a-4577-9f23-686d0564a83a")
-	)
-	(wire
-		(pts
-			(xy 104.14 142.24) (xy 109.22 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbef4740-cf5a-4755-b21c-76d1e7ebc7ca")
-	)
-	(wire
-		(pts
-			(xy 157.48 88.9) (xy 162.56 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc6c4f0e-02b3-49b5-92fd-e6817fc45368")
-	)
-	(wire
-		(pts
-			(xy 157.48 106.68) (xy 180.34 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c04b36fd-de80-4b9c-b288-cb8e82849640")
-	)
-	(wire
-		(pts
-			(xy 104.14 147.32) (xy 104.14 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1f11d8f-f8f8-43b6-a517-4d8b2b733073")
-	)
-	(wire
-		(pts
-			(xy 180.34 88.9) (xy 190.5 88.9)
+			(xy 180.34 96.52) (xy 190.5 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3575,97 +1555,27 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 86.36) (xy 137.16 86.36)
+			(xy 121.92 93.98) (xy 137.16 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c4da4b8f-27e9-4ede-bf42-70404e15f11f")
+		(uuid "d4fa1845-9a2c-4b0f-b54d-da064e6a3584")
 	)
 	(wire
 		(pts
-			(xy 99.06 129.54) (xy 114.3 129.54)
+			(xy 144.78 71.12) (xy 149.86 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c53b324a-41df-4e29-980c-fa73fdb57b40")
+		(uuid "d7f672ea-c347-42fd-a0b4-2e7679972297")
 	)
 	(wire
 		(pts
-			(xy 157.48 71.12) (xy 162.56 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7a946d4-06af-4cd3-ac10-1841c9d1968d")
-	)
-	(wire
-		(pts
-			(xy 175.26 58.42) (xy 175.26 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb7506ba-e3ad-46da-9a29-f087de16e9fa")
-	)
-	(wire
-		(pts
-			(xy 157.48 60.96) (xy 157.48 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc823868-4674-41dd-b13e-eddab5acbc94")
-	)
-	(wire
-		(pts
-			(xy 129.54 111.76) (xy 129.54 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2bab0c7-2bf6-44e2-aa95-785e13d7f6f7")
-	)
-	(wire
-		(pts
-			(xy 99.06 149.86) (xy 99.06 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d705996a-0fee-4bd6-9106-ea3ba78479c6")
-	)
-	(wire
-		(pts
-			(xy 185.42 71.12) (xy 190.5 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9da7f80-c9a3-4e5b-929e-dd77b56a3e39")
-	)
-	(wire
-		(pts
-			(xy 114.3 109.22) (xy 104.14 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dae57de7-3586-4e07-9537-f804472dab4b")
-	)
-	(wire
-		(pts
-			(xy 172.72 83.82) (xy 185.42 83.82)
+			(xy 172.72 91.44) (xy 185.42 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3675,37 +1585,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 121.92) (xy 175.26 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dccebb53-a962-403b-96c0-00e72a82a2c8")
-	)
-	(wire
-		(pts
-			(xy 114.3 106.68) (xy 114.3 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e08d26f2-4d70-4312-acf6-2465888bd59b")
-	)
-	(wire
-		(pts
-			(xy 109.22 149.86) (xy 109.22 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1a349be-8a24-4d6d-bf45-da7a338583d7")
-	)
-	(wire
-		(pts
-			(xy 185.42 96.52) (xy 185.42 99.06)
+			(xy 185.42 104.14) (xy 185.42 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3715,27 +1595,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 68.58) (xy 162.56 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3a78e32-3d1f-4591-96f7-235896d8aa45")
-	)
-	(wire
-		(pts
-			(xy 165.1 111.76) (xy 170.18 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e439418c-5bad-4297-abba-b202c2a9c038")
-	)
-	(wire
-		(pts
-			(xy 180.34 99.06) (xy 182.88 99.06)
+			(xy 180.34 106.68) (xy 182.88 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3745,47 +1605,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 111.76) (xy 170.18 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8262da8-2aea-4dcf-a72b-dc9ded71082e")
-	)
-	(wire
-		(pts
-			(xy 152.4 60.96) (xy 157.48 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9a3d1db-cd2b-48d3-b294-8e872c3f0f5f")
-	)
-	(wire
-		(pts
-			(xy 180.34 71.12) (xy 185.42 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecdd41b5-5a8b-498a-8306-652df20c5564")
-	)
-	(wire
-		(pts
-			(xy 91.44 91.44) (xy 137.16 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efbb03dd-be00-417d-aaac-bba1829bf6b9")
-	)
-	(wire
-		(pts
-			(xy 185.42 83.82) (xy 190.5 83.82)
+			(xy 185.42 91.44) (xy 190.5 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3795,97 +1615,27 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 60.96) (xy 185.42 63.5)
+			(xy 134.62 76.2) (xy 129.54 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f32a4a90-0960-40a7-879b-5b174dffe8b0")
+		(uuid "f98b72e0-3842-4afb-ad65-22c3a73e7961")
 	)
 	(wire
 		(pts
-			(xy 167.64 68.58) (xy 167.64 71.12)
+			(xy 121.92 91.44) (xy 137.16 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f3dd73bf-5bd9-4752-9941-19cb6fe81811")
+		(uuid "f9f1a085-4958-433b-b033-28cb944752cc")
 	)
 	(wire
 		(pts
-			(xy 109.22 152.4) (xy 109.22 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f43f4be6-05f0-4cc8-854c-0cfc2b741931")
-	)
-	(wire
-		(pts
-			(xy 190.5 71.12) (xy 195.58 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5deee62-af58-47d9-8fe8-09367df7bf2c")
-	)
-	(wire
-		(pts
-			(xy 104.14 119.38) (xy 104.14 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6cb8f09-78eb-4914-9e4c-334c74e73f73")
-	)
-	(wire
-		(pts
-			(xy 114.3 127) (xy 114.3 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7a922e7-4518-477c-9131-ee18ed66ab3b")
-	)
-	(wire
-		(pts
-			(xy 175.26 60.96) (xy 175.26 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa15fdc0-92ec-4557-9382-bcc724192387")
-	)
-	(wire
-		(pts
-			(xy 238.76 124.46) (xy 238.76 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "face6375-d5d4-47dc-a66e-6006aa2596aa")
-	)
-	(wire
-		(pts
-			(xy 208.28 129.54) (xy 208.28 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb7728c9-4d7f-4bd4-9ecc-df072dfcc38a")
-	)
-	(wire
-		(pts
-			(xy 172.72 88.9) (xy 180.34 88.9)
+			(xy 172.72 96.52) (xy 180.34 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3895,86 +1645,36 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 121.92) (xy 99.06 129.54)
+			(xy 139.7 71.12) (xy 142.24 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fcc933fd-e50d-4f61-a0ad-178ecaa01d63")
+		(uuid "fd59d4b7-17ba-4216-aa2e-6fceb60b1ce8")
 	)
 	(wire
 		(pts
-			(xy 134.62 106.68) (xy 134.62 119.38)
+			(xy 121.92 96.52) (xy 137.16 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fcdfcd2e-665c-49ec-8ec5-0ce149757420")
+		(uuid "fffa437d-4a44-46a5-a22a-e9d4e60447d3")
 	)
-	(wire
-		(pts
-			(xy 119.38 147.32) (xy 129.54 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd4b92ca-46ca-44be-8df2-01c3689e9321")
-	)
-	(wire
-		(pts
-			(xy 114.3 129.54) (xy 114.3 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe61a513-8bdb-4d01-942f-cdc0a6e3f5f5")
-	)
-	(wire
-		(pts
-			(xy 109.22 157.48) (xy 119.38 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff675c78-1d2e-4723-a135-b8faa1a45b86")
-	)
-	(label "GND"
-		(at 114.3 132.08 90)
+	(label "CAN_F_N"
+		(at 157.48 93.98 0)
 		(effects
 			(font
-				(size 0.635 0.635)
+				(size 0.889 0.889)
 			)
 			(justify left bottom)
 		)
-		(uuid "1aa68b64-37ae-4817-80a6-2071e12b306b")
-	)
-	(label "FLTR"
-		(at 157.48 111.76 0)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "1edaac84-9794-4211-845f-91fb528401f4")
+		(uuid "148d1862-cdee-4f70-ac34-a0b730e56c60")
 	)
 	(label "GND"
-		(at 175.26 124.46 90)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "2c055ca1-3787-4439-b096-c71a1b5e619d")
-	)
-	(label "GND"
-		(at 182.88 101.6 90)
+		(at 182.88 109.22 90)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -3983,28 +1683,8 @@
 		)
 		(uuid "30b56a1e-7b03-42ba-a268-37187f0ac465")
 	)
-	(label "GND"
-		(at 167.64 73.66 90)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "34bcaf15-cc81-4b9c-8d3d-4802e1171d15")
-	)
-	(label "+3V3"
-		(at 114.3 106.68 270)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "42ebdf92-44bb-4fb1-9608-4245c5b303f1")
-	)
 	(label "CAN_P"
-		(at 172.72 83.82 0)
+		(at 172.72 91.44 0)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -4013,88 +1693,8 @@
 		)
 		(uuid "47afe6f1-b616-4852-8d62-df667b320566")
 	)
-	(label "+V_{BAT}"
-		(at 238.76 124.46 270)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "553554da-17fc-4b67-a85c-2a18b08c8cbd")
-	)
-	(label "+3V3"
-		(at 114.3 55.88 270)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "64877284-d3a8-4796-b02b-92355bd12f60")
-	)
 	(label "GND"
-		(at 180.34 124.46 90)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "6c0d19e8-b370-4daa-b5e7-5be4bc14fe71")
-	)
-	(label "+V_{SUP}"
-		(at 175.26 55.88 270)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "773069a7-98fb-4891-90d5-032feba3a426")
-	)
-	(label "RST"
-		(at 137.16 111.76 180)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "81d1536b-19ca-40ec-807b-03571579d612")
-	)
-	(label "+V_{SUP}"
-		(at 198.12 116.84 270)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "859475de-9e96-4da2-9d43-24056cc56e95")
-	)
-	(label "GND"
-		(at 175.26 73.66 90)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "8af0df9f-bef5-4daf-818c-22d5ad9ac929")
-	)
-	(label "CAN_F_N"
-		(at 157.48 88.9 0)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "8b6520a2-55f1-429f-87b6-74d16fe239e3")
-	)
-	(label "GND"
-		(at 134.62 73.66 90)
+		(at 129.54 81.28 90)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -4103,48 +1703,8 @@
 		)
 		(uuid "90fbb039-c616-4eaf-8f8a-22e7b96b6b25")
 	)
-	(label "GPO2"
-		(at 137.16 99.06 180)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "95e8de82-cd15-4c27-87d4-ecf778875c3d")
-	)
-	(label "SDO"
-		(at 137.16 83.82 180)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "98537a1f-c50c-4cb1-8e7e-e19cccd1c16f")
-	)
-	(label "GND"
-		(at 208.28 139.7 90)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "9f7475ff-e33a-41be-8761-eebda694a9c5")
-	)
-	(label "+V_{BAT}"
-		(at 208.28 127 270)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "a8ce153a-5ebe-4588-85b9-b082185687d8")
-	)
 	(label "CAN_N"
-		(at 172.72 88.9 0)
+		(at 172.72 96.52 0)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -4152,36 +1712,6 @@
 			(justify left bottom)
 		)
 		(uuid "aa4f8add-07a1-4353-a5a9-4e0a8e54fc1f")
-	)
-	(label "+V_{SUP}"
-		(at 147.32 71.12 90)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left bottom)
-		)
-		(uuid "b1f63a7e-a8b8-480c-a295-8182d367dd2f")
-	)
-	(label "+3V3"
-		(at 109.22 139.7 270)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "bc7e2a35-dff4-49dd-aa96-03429cbb111d")
-	)
-	(label "V_{CC_{OUT}}"
-		(at 152.4 71.12 90)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left bottom)
-		)
-		(uuid "bcb50e2a-ce47-4a13-8005-fe22838b4c17")
 	)
 	(label "+3V3"
 		(at 233.68 124.46 270)
@@ -4194,7 +1724,7 @@
 		(uuid "c3227f98-97f6-4adc-ba4d-3304876aa461")
 	)
 	(label "CAN_F_P"
-		(at 157.48 83.82 0)
+		(at 157.48 91.44 0)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -4204,7 +1734,7 @@
 		(uuid "d11628cd-38aa-4a56-b4d3-716f658acdcd")
 	)
 	(label "GND"
-		(at 147.32 124.46 90)
+		(at 147.32 109.22 90)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -4214,7 +1744,7 @@
 		(uuid "dc4a5040-d7f7-4df7-b96b-269ed3b287c3")
 	)
 	(label "+3V3"
-		(at 129.54 55.88 270)
+		(at 142.24 66.04 270)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -4222,26 +1752,6 @@
 			(justify right bottom)
 		)
 		(uuid "e8fb2c04-5b0e-4f7d-b8cc-a126a3acd35a")
-	)
-	(label "OSC1"
-		(at 137.16 104.14 180)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify right bottom)
-		)
-		(uuid "e92abd31-fbbc-47d0-a788-d3aa28ebf8ec")
-	)
-	(label "GND"
-		(at 109.22 160.02 90)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "ebdbe530-dcd7-483f-94db-cd3a8e91c845")
 	)
 	(label "GND"
 		(at 243.84 132.08 90)
@@ -4264,20 +1774,9 @@
 		)
 		(uuid "013f997d-f241-4a2e-9410-62b83bbde568")
 	)
-	(hierarchical_label "SDI"
-		(shape input)
-		(at 91.44 81.28 180)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify right)
-		)
-		(uuid "1fd868bb-f65e-4e8a-ac3c-ff2c71894cd7")
-	)
 	(hierarchical_label "CAN_P"
 		(shape bidirectional)
-		(at 190.5 83.82 0)
+		(at 190.5 91.44 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -4286,49 +1785,16 @@
 		)
 		(uuid "2af01152-6370-427b-a948-77dee5271102")
 	)
-	(hierarchical_label "~{WKRQ}"
-		(shape output)
-		(at 91.44 93.98 180)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify right)
-		)
-		(uuid "4010af0d-2343-4031-8f56-148b4328b775")
-	)
-	(hierarchical_label "~{Reset Node}"
-		(shape output)
-		(at 91.44 99.06 180)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify right)
-		)
-		(uuid "561f7118-ac61-4d94-90b1-e6f1cae7b9cc")
-	)
-	(hierarchical_label "~{CS}"
+	(hierarchical_label "TXD"
 		(shape input)
-		(at 91.44 86.36 180)
+		(at 121.92 91.44 180)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
 			(justify right)
 		)
-		(uuid "6a3f9a96-5688-4211-b008-5f228e60d030")
-	)
-	(hierarchical_label "~{FLT_{BUS}}"
-		(shape output)
-		(at 91.44 91.44 180)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify right)
-		)
-		(uuid "893386c9-fd05-4d9f-b3e0-663d6c19d52d")
+		(uuid "3833a9c7-ddc2-47ff-a8c6-19ae59d57285")
 	)
 	(hierarchical_label "+3V3"
 		(shape input)
@@ -4341,31 +1807,20 @@
 		)
 		(uuid "b9829169-a559-4ee3-87fa-70e7ee051ff3")
 	)
-	(hierarchical_label "+V_{BAT}"
+	(hierarchical_label "STB"
 		(shape input)
-		(at 238.76 129.54 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ca5cdc06-b16d-4bcd-a40f-c600365da749")
-	)
-	(hierarchical_label "WD Trigger"
-		(shape input)
-		(at 91.44 96.52 180)
+		(at 121.92 96.52 180)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
 			(justify right)
 		)
-		(uuid "debf39a4-4ec8-401d-8960-11e327d9a197")
+		(uuid "bf670e38-c1b1-42d4-94df-61cd9fb707ee")
 	)
 	(hierarchical_label "CAN_N"
 		(shape bidirectional)
-		(at 190.5 88.9 0)
+		(at 190.5 96.52 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -4374,169 +1829,44 @@
 		)
 		(uuid "df10dc1e-df6a-4247-be67-6dfe07de4dc9")
 	)
-	(hierarchical_label "SCLK"
-		(shape input)
-		(at 91.44 78.74 180)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify right)
-		)
-		(uuid "e5247f64-3f3b-4a67-b23f-2cff8bc2f6af")
-	)
-	(hierarchical_label "MISO"
+	(hierarchical_label "RXD"
 		(shape output)
-		(at 91.44 83.82 180)
+		(at 121.92 93.98 180)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
 			(justify right)
 		)
-		(uuid "ff20beeb-0149-45e4-9d99-8d760c6a9fdd")
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 175.26 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "01f005a3-8666-44c6-a30b-52c1d9982abd")
-		(property "Reference" "C705"
-			(at 175.26 64.77 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 175.26 67.31 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C915760"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 175.26 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "c3f80469-3163-43fd-8c67-78a1cfc18591")
-		)
-		(pin "1"
-			(uuid "903b293b-62bd-4ecf-81e0-5f4ac553828d")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C705")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C705")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "f5ea297d-22a8-4680-8097-58cb0cb96022")
 	)
 	(symbol
 		(lib_id "My Power Management:+V (Local)")
 		(at 233.68 124.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "09297015-a6c5-42ad-8d81-cb4e41d84ba4")
 		(property "Reference" "+V16"
 			(at 234.95 121.9199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Value" "+3V3"
 			(at 233.68 121.285 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -4546,29 +1876,35 @@
 		)
 		(property "Footprint" ""
 			(at 233.68 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 233.68 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 233.68 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4591,15 +1927,19 @@
 	)
 	(symbol
 		(lib_id "PersonalSchematicSymbolLibrary:D_TVS_Small_Filled")
-		(at 180.34 93.98 270)
+		(at 180.34 101.6 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "124fc08e-ec20-4c3e-adf2-c1835f1d7bfb")
 		(property "Reference" "D702"
-			(at 178.435 93.98 0)
+			(at 178.435 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -4608,91 +1948,108 @@
 			)
 		)
 		(property "Value" "SZESD7241N2T5G"
-			(at 177.8 92.7101 90)
+			(at 177.8 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Personal_FootprintLibrary:DFN1006-2"
-			(at 180.34 93.98 0)
+			(at 180.34 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 180.34 93.98 0)
+		(property "Datasheet" ""
+			(at 180.34 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol, filled shape"
-			(at 180.34 93.98 0)
+			(at 180.34 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 175.26 93.98 0)
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer Part Number" "SZESD7241N2T5G"
-			(at 175.26 104.14 0)
+			(at 175.26 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C604770"
-			(at 167.64 93.98 0)
+			(at 167.64 101.6 0)
+			(hide yes)
 			(show_name yes)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/onsemi/SZESD7241N2T5G/7221019?s=N4IgTCBcDaIMoC0CicAiB2MAWAjAOTABUBWAcRAF0BfIA"
-			(at 165.1 93.98 0)
+			(at 165.1 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/onsemi/SZESD7241N2T5G?qs=z6PAvqrnkvSq0oMCl81g4Q%3D%3D"
-			(at 162.56 93.98 0)
+			(at 162.56 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4717,16 +2074,20 @@
 		)
 	)
 	(symbol
-		(lib_id "My Interface - Automotive:TCAN4550RGY")
+		(lib_id "My Interface - Automotive:TCAN3403-Q1")
 		(at 147.32 93.98 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "1397b9e5-8cc9-4a05-99c7-9eaeaa96f6df")
+		(uuid "1ebe4e4f-c47c-480b-aa8b-10cf150b791a")
 		(property "Reference" "U701"
-			(at 149.4633 119.38 0)
+			(at 156.22 84.78 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -4734,8 +2095,10 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TCAN4550-Q1"
-			(at 147.32 100.33 90)
+		(property "Value" "TCAN3403-Q1"
+			(at 149.86 103.38 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -4743,495 +2106,129 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm"
+		(property "Footprint" "Personal_FootprintLibrary:VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm"
 			(at 154.94 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 					(italic yes)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tcan4550.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tcan3403-q1"
 			(at 154.94 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
-		(property "Description" "CAN-FD controller with integrated transceiver, 5Mbps, 3.3V to 5V supply, SPI interface, VQFN-20"
+		(property "Description" "Automotive 3.3V CAN FD transceiver, standby with bus wake-up, VIO, ±58V bus fault, VSON-8 (DRB) 3x3mm"
 			(at 154.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 147.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number" "TCAN4550RGYRQ1"
+		(property "Manufacturer Part Number" "TCAN3403DRBRQ1"
 			(at 147.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C2876736"
+		(property "LCSC" "C32921356"
 			(at 147.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/TCAN4550RGYRQ1/10820438"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/TCAN3403DRBRQ1/24421036"
 			(at 147.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Texas-Instruments/TCAN4550RGYRQ1?qs=j%252B1pi9TdxUbue50dywkjNA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=TCAN3403DRBRQ1"
 			(at 147.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
-		)
-		(pin "11"
-			(uuid "120e5571-ed09-4265-95b3-bf6102853986")
 		)
 		(pin "1"
-			(uuid "00ff22ce-c7bc-4382-b772-fe1027c9673f")
-		)
-		(pin "18"
-			(uuid "94a0f3b1-a277-4297-a26a-14e3f37ae97a")
-		)
-		(pin "8"
-			(uuid "8d2a142f-6639-451f-8763-7d98ab71e67e")
-		)
-		(pin "6"
-			(uuid "841bbef1-4523-48ed-8e8d-1a09a0d4ba23")
-		)
-		(pin "12"
-			(uuid "37755696-583e-4aef-aa70-6c8b13d60b0d")
+			(uuid "147b8302-ad41-4c68-91e0-375ae581afa7")
 		)
 		(pin "2"
-			(uuid "28485af6-64fa-4849-a906-6a33f56d29ab")
-		)
-		(pin "7"
-			(uuid "243775d1-3287-405e-bb7e-4e10be893d7d")
+			(uuid "97aa4553-c369-4a80-bafd-09aecd3da821")
 		)
 		(pin "3"
-			(uuid "b96263fa-d92f-41d3-83b6-77010813ed9e")
-		)
-		(pin "21"
-			(uuid "1d03a054-54a2-44ad-84d1-6973b01377c6")
-		)
-		(pin "9"
-			(uuid "2551a5c9-b973-4c5e-aff4-e4bf556a0082")
-		)
-		(pin "13"
-			(uuid "50f4c9bb-f2b0-49bc-a3d4-168d0bbcaf2d")
-		)
-		(pin "20"
-			(uuid "5eb25714-5821-4a6f-9fba-5525010a987e")
-		)
-		(pin "19"
-			(uuid "2f731790-1ea0-4dd1-9b2a-dd46884b0015")
+			(uuid "b2108efd-c1c9-4379-b27e-4990d2ccea99")
 		)
 		(pin "4"
-			(uuid "9082395b-8499-4bda-b29c-ac41284f0b01")
-		)
-		(pin "17"
-			(uuid "1e6f27e4-c7f6-4a11-bd50-fb53a360696d")
-		)
-		(pin "14"
-			(uuid "41eb54dd-1e14-4c74-9c67-ec3678fd2984")
-		)
-		(pin "15"
-			(uuid "c75cd583-178f-4b0a-9159-2f9bebb90a43")
-		)
-		(pin "10"
-			(uuid "40f77398-3914-4812-bf5e-117ce041afc5")
+			(uuid "24af9e71-5682-49a1-91df-66645e086041")
 		)
 		(pin "5"
-			(uuid "6d8106b4-92e2-49ac-ac87-a4251de8715a")
+			(uuid "6237a553-3533-47a4-aa37-581ac04510ad")
 		)
-		(pin "16"
-			(uuid "8512af07-85b4-4977-b79d-49e82e5a37cb")
+		(pin "6"
+			(uuid "ec317e82-d405-4206-91bd-0f2774ed2452")
+		)
+		(pin "7"
+			(uuid "0641947f-265f-4722-aaaf-265dee2a48d5")
+		)
+		(pin "8"
+			(uuid "cce6cb10-a84f-412e-9948-b5d4e7b3c008")
+		)
+		(pin "9"
+			(uuid "5d0c7a52-6b1e-4f0a-9f63-2a4c8e71b909")
 		)
 		(instances
 			(project "ESP32-S3_WLED_UnderGlow_Hat"
 				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
 					(reference "U701")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "U701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PersonalSchematicSymbolLibrary:D_Zener_Small_Filled")
-		(at 208.28 134.62 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "15c049b3-05ff-48b0-b74b-e9282935182a")
-		(property "Reference" "D704"
-			(at 206.375 134.62 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "D15V0H1U2LP-7B"
-			(at 203.2 137.16 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Personal_FootprintLibrary:DFN1006-2"
-			(at 208.28 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 208.28 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Zener diode, small symbol, filled shape"
-			(at 208.28 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Diodes Incorporated"
-			(at 208.28 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "D15V0H1U2LP-7B"
-			(at 208.28 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C1973850"
-			(at 208.28 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/diodes-incorporated/D15V0H1U2LP-7B/9089765"
-			(at 208.28 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Diodes-Incorporated/D15V0H1U2LP-7B?qs=y6ZabgHbY%252ByqgwdrQEA6wA%3D%3D"
-			(at 208.28 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "41aff3a4-7177-4d72-9e98-e15b5f7c57c7")
-		)
-		(pin "2"
-			(uuid "3720f867-4a29-4902-ba0c-a2f61134d799")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "D704")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "D704")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:GND (Local)")
-		(at 109.22 160.02 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17a0f650-39ef-40e3-a272-f4ff552bdb7e")
-		(property "Reference" "GND17"
-			(at 109.22 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 109.22 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 109.22 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1da07c4c-a7f2-4951-ae88-6269c534b27a")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND17")
-					(unit 1)
-				)
-			)
-			(project ""
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND711")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:GND (Local)")
-		(at 208.28 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "236acc48-6900-4498-abce-1d0b9cdf2730")
-		(property "Reference" "GND16"
-			(at 208.28 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 208.28 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "abdcb3f5-b5e5-4a3b-b836-228b1815a253")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND16")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND710")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:GND (Local)")
-		(at 175.26 73.66 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "275b7d01-91bc-439d-b365-ae90b55de1d6")
-		(property "Reference" "GND9"
-			(at 175.26 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 175.26 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 175.26 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 175.26 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "949524fb-7168-4673-8e2b-68c2f8f19dfe")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND9")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND703")
 					(unit 1)
 				)
 			)
@@ -5239,25 +2236,31 @@
 	)
 	(symbol
 		(lib_id "My Power Management:+V (Local)")
-		(at 129.54 55.88 0)
+		(at 142.24 66.04 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "27ae45a0-3719-48e1-a18a-002ea0328725")
 		(property "Reference" "+V12"
-			(at 130.81 53.3399 0)
+			(at 143.51 63.4999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Value" "+3V3"
-			(at 129.54 52.705 0)
+			(at 142.24 62.865 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -5266,30 +2269,36 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 55.88 0)
+			(at 142.24 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 55.88 0)
+			(at 142.24 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
-			(at 129.54 55.88 0)
+			(at 142.24 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5312,135 +2321,19 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 160.02 116.84 0)
+		(at 129.54 73.66 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
-		(uuid "2e14ac52-6ee8-4c1a-bd12-fe17e254daa8")
-		(property "Reference" "C713"
-			(at 160.02 115.57 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 160.02 118.11 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C915760"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 160.02 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "492d20bd-fa56-4e9e-9b56-f5272e4c3628")
-		)
-		(pin "1"
-			(uuid "b7453805-2c23-41f7-af8c-446d33282ce4")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C713")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C713")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 129.54 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "30d72f09-4fde-4763-b16b-11c7484827cd")
 		(property "Reference" "C701"
-			(at 129.54 64.77 0)
+			(at 129.54 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -5449,7 +2342,9 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 129.54 67.31 0)
+			(at 129.54 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -5458,75 +2353,91 @@
 			)
 		)
 		(property "Footprint" "My Capacitors:C_0603_Dense"
-			(at 129.54 66.04 0)
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 129.54 66.04 0)
+		(property "Datasheet" ""
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 129.54 66.04 0)
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 129.54 66.04 0)
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer Part Number" "GRM188C61E226ME01D"
-			(at 129.54 66.04 0)
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C29519229"
-			(at 129.54 66.04 0)
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188C61E226ME01D/22528367"
-			(at 129.54 66.04 0)
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188C61E226ME01D?qs=Z%252BL2brAPG1JcH41Chu2%252B6A%3D%3D"
-			(at 129.54 66.04 0)
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5552,15 +2463,19 @@
 	)
 	(symbol
 		(lib_id "PersonalSchematicSymbolLibrary:D_TVS_Small_Filled")
-		(at 185.42 93.98 270)
+		(at 185.42 101.6 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "31d23907-f869-4b93-b647-63b0541f4f5f")
 		(property "Reference" "D703"
-			(at 183.515 93.98 0)
+			(at 183.515 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -5569,91 +2484,108 @@
 			)
 		)
 		(property "Value" "SZESD7241N2T5G"
-			(at 182.88 92.7101 90)
+			(at 182.88 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Personal_FootprintLibrary:DFN1006-2"
-			(at 185.42 93.98 0)
+			(at 185.42 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 185.42 93.98 0)
+		(property "Datasheet" ""
+			(at 185.42 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol, filled shape"
-			(at 185.42 93.98 0)
+			(at 185.42 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 180.34 93.98 0)
+			(at 180.34 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer Part Number" "SZESD7241N2T5G"
-			(at 180.34 104.14 0)
+			(at 180.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C604770"
-			(at 172.72 93.98 0)
+			(at 172.72 101.6 0)
+			(hide yes)
 			(show_name yes)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/onsemi/SZESD7241N2T5G/7221019?s=N4IgTCBcDaIMoC0CicAiB2MAWAjAOTABUBWAcRAF0BfIA"
-			(at 170.18 93.98 0)
+			(at 170.18 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/onsemi/SZESD7241N2T5G?qs=z6PAvqrnkvSq0oMCl81g4Q%3D%3D"
-			(at 167.64 93.98 0)
+			(at 167.64 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5679,15 +2611,19 @@
 	)
 	(symbol
 		(lib_id "PersonalSchematicSymbolLibrary:Choke_CommonMode_TDK_ACM0805")
-		(at 167.64 86.36 0)
+		(at 167.64 93.98 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a00232d-70ec-41c3-8e27-041c36a656bd")
 		(property "Reference" "CMC701"
-			(at 167.64 82.55 0)
+			(at 167.64 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -5695,93 +2631,110 @@
 			)
 		)
 		(property "Value" "CMC 0805"
-			(at 167.64 81.28 0)
+			(at 167.64 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Personal_FootprintLibrary:CMC_0805"
-			(at 181.61 110.49 0)
+			(at 181.61 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_signal_acm2012h-t03_en.pdf"
-			(at 167.64 101.6 0)
+			(at 167.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Description" "Common mode choke, 115mA, 80VDC, 51mH, 3.0 Ohm, ACT1210D-510-2P-TL00"
-			(at 167.64 99.06 0)
+			(at 167.64 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 167.64 96.52 0)
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer Part Number" "ACM2012H-900-2P-T03"
-			(at 172.72 96.52 0)
+			(at 172.72 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C448605"
-			(at 167.64 104.14 0)
+			(at 167.64 111.76 0)
+			(hide yes)
 			(show_name yes)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/tdk-corporation/ACM2012H-900-2P-T03/10820106"
-			(at 167.64 106.68 0)
+			(at 167.64 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/TDK/ACT1210D-510-2P-TL00?qs=t7xnP681wgVhd%2FTE7Ev4%252BA%3D%3D"
-			(at 167.64 109.22 0)
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5812,811 +2765,70 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 129.54 99.06 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "42576364-135a-4ece-8baa-4ba6d894911e")
-		(property "Reference" "R703"
-			(at 129.54 97.79 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "470R"
-			(at 129.54 99.06 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" "My Resistors:R_0201_Dense"
-			(at 129.54 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 129.54 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 129.54 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 129.54 99.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "AC0201FR-07470RL"
-			(at 129.54 99.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C226558"
-			(at 129.54 99.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-07470RL/5894660"
-			(at 129.54 99.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-07470RL?qs=NgbZBzc1CyHiuSAFKqzYpg%3D%3D"
-			(at 129.54 99.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "80459068-2e15-4d91-9885-6bd73f3653cd")
-		)
-		(pin "2"
-			(uuid "6d96e9f4-dce4-425e-8a2d-dd258c430f08")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R703")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R703")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xxx1Gyy:74LVC1G125")
-		(at 111.76 147.32 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4599713a-f1c5-44cf-b4c1-2b4238ba6eae")
-		(property "Reference" "U702"
-			(at 113.03 143.51 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "74LV1T125"
-			(at 113.03 144.78 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "Personal_FootprintLibrary:X2SON5_SOT1226_0.8x0.8mm"
-			(at 111.76 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74LV1T125.pdf"
-			(at 115.57 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Buffer, 3-State"
-			(at 119.38 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Nexperia"
-			(at 111.76 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "74LV1T125GXH"
-			(at 111.76 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C547939"
-			(at 111.76 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/nexperia-usa-inc/74LV1T125GXH/8276616"
-			(at 111.76 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Nexperia/74LV1T125GXH?qs=W0yvOO0ixfGB1ESM2KEKxQ%3D%3D"
-			(at 111.76 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4e083674-2332-460c-b088-2e37425f177a")
-		)
-		(pin "1"
-			(uuid "38c1b838-a29a-4189-8864-a93675d40434")
-		)
-		(pin "4"
-			(uuid "0eac214e-02f9-455e-8c1a-bfa11b693c04")
-		)
-		(pin "5"
-			(uuid "80210851-9973-45fd-8d3d-40e9bf445f82")
-		)
-		(pin "3"
-			(uuid "81fe6ef7-16c8-43d7-a022-2bf89a4b5d5b")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "U702")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "U702")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 129.54 83.82 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "45aea71a-9bc8-45c0-a91f-892ca05c7d28")
-		(property "Reference" "R702"
-			(at 129.54 82.55 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Value" "33R"
-			(at 129.54 83.82 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" "My Resistors:R_0201_Dense"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 129.54 83.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "AC0201FR-0733RL"
-			(at 129.54 83.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C226514"
-			(at 129.54 83.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
-			(at 129.54 83.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
-			(at 129.54 83.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1754d768-de9c-4f96-af62-aee0c4a9303b")
-		)
-		(pin "2"
-			(uuid "4f8e8330-8ce6-4c89-9bd8-033cf12bd53f")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R702")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R702")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 165.1 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4c261889-c360-48d6-a53f-743dbd10384a")
-		(property "Reference" "C714"
-			(at 165.1 115.57 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 165.1 118.11 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C915760"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 165.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "89e07216-d11f-4298-8ab5-928d30804280")
-		)
-		(pin "1"
-			(uuid "429699af-6b08-4c49-90f6-26ca24812cf0")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C714")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C714")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:GND (Local)")
-		(at 114.3 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "51a745b2-297d-4f84-ab04-4656b2ecde3a")
-		(property "Reference" "GND14"
-			(at 114.3 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 114.3 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 114.3 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "18b93daa-a77b-4013-8cdb-88a4295967e6")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND14")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND708")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 190.5 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "55788765-acf6-4619-ad84-a7519a069519")
-		(property "Reference" "C709"
-			(at 190.5 64.77 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "22uF"
-			(at 190.5 67.31 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0603_Dense"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRM188C61E226ME01D"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29519229"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188C61E226ME01D/22528367"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188C61E226ME01D?qs=Z%252BL2brAPG1JcH41Chu2%252B6A%3D%3D"
-			(at 190.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4b21a6d0-042b-4379-b047-0e8a5e969a11")
-		)
-		(pin "2"
-			(uuid "c684d55f-93e5-446a-b1ed-625d527496a0")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C709")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C709")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:+V (Local)")
-		(at 114.3 106.68 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "55bde561-ab92-468e-90e8-92938ec8cef3")
-		(property "Reference" "+V14"
-			(at 115.57 104.1399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 114.3 103.505 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 114.3 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8cffacad-817d-4963-a56b-532505894e8a")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V14")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V704")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "My Power Management:GND (Local)")
 		(at 243.84 132.08 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b082829-010d-439c-a102-446868dc6beb")
 		(property "Reference" "GND15"
 			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6638,325 +2850,70 @@
 		)
 	)
 	(symbol
-		(lib_id "My Power Management:+V (Local)")
-		(at 198.12 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "5e162fd3-7364-46b5-8357-c10f03f1f11d")
-		(property "Reference" "+V15"
-			(at 199.39 114.2999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "+V_{SUP}"
-			(at 198.12 113.665 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2351aff1-82de-41c8-ab0f-a04c2dad980a")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V15")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V705")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PersonalSchematicSymbolLibrary:D_Schottky_Small_Filled")
-		(at 198.12 121.92 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "63cb748f-03bf-44b5-beac-a80b6c9e2b24")
-		(property "Reference" "D701"
-			(at 196.215 121.92 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "PMEG4002ESFYL"
-			(at 193.04 124.46 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "My Package_Leadless:DFN0603-2"
-			(at 198.12 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 198.12 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Schottky diode, small symbol, filled shape"
-			(at 198.12 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Nexperia USA Inc."
-			(at 198.12 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "PMEG4002ESFYL"
-			(at 198.12 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C22435168"
-			(at 198.12 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/nexperia-usa-inc/PMEG4002ESFYL/5395786"
-			(at 198.12 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Nexperia/PMEG4002ESFYL?qs=Yna0arPQ0CSta5CQy4fS5A%3D%3D"
-			(at 198.12 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e0c3ae83-f945-4207-9370-4ac8757d3b64")
-		)
-		(pin "2"
-			(uuid "e5b210a1-4ddb-4b72-b1be-9bd8c09e94d1")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "D701")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "D701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 198.12 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "67ddb6d7-275f-4b75-9895-a413b81f2998")
-		(property "Reference" "#FLG0105"
-			(at 198.12 114.935 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 198.12 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 198.12 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 198.12 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9708948e-1a46-4d08-87b1-99ba00c33bd8")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "#FLG0105")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "#FLG0701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "My Power Management:GND (Local)")
-		(at 147.32 124.46 0)
+		(at 147.32 109.22 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69d94fa8-3e97-4d9e-a70e-7ff27c133784")
 		(property "Reference" "GND11"
-			(at 147.32 124.46 0)
+			(at 147.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 124.46 0)
+			(at 147.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 124.46 0)
+			(at 147.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 124.46 0)
+			(at 147.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
-			(at 147.32 124.46 0)
+			(at 147.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6979,255 +2936,19 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 99.06 147.32 0)
+		(at 139.7 73.66 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
-		(uuid "8942fc7c-f072-4d2b-83bf-e9771d6f79f2")
-		(property "Reference" "C717"
-			(at 99.06 146.05 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 99.06 148.59 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C915760"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 99.06 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "b7bf8e09-8dd1-4cef-b399-74d270f7b970")
-		)
-		(pin "1"
-			(uuid "3cf6b99e-e385-4a54-aed4-e04358ae7e19")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C717")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C717")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 195.58 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "97779bb8-4097-4897-9419-faa34bdc8f7c")
-		(property "Reference" "C710"
-			(at 195.58 64.77 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "22uF"
-			(at 195.58 67.31 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0603_Dense"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRM188C61E226ME01D"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29519229"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188C61E226ME01D/22528367"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188C61E226ME01D?qs=Z%252BL2brAPG1JcH41Chu2%252B6A%3D%3D"
-			(at 195.58 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d252d3fb-d419-4547-9e21-b20fdd3e8bac")
-		)
-		(pin "2"
-			(uuid "57c34579-1168-4386-a4b3-6137bab7d54f")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C710")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C710")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 157.48 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c723a90-47d4-48ea-bce5-0876e1f780dc")
 		(property "Reference" "C703"
-			(at 157.48 64.77 0)
+			(at 139.7 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -7236,7 +2957,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 157.48 67.31 0)
+			(at 139.7 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -7245,75 +2968,91 @@
 			)
 		)
 		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 157.48 66.04 0)
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 157.48 66.04 0)
+		(property "Datasheet" ""
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 157.48 66.04 0)
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 157.48 66.04 0)
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 157.48 66.04 0)
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C915760"
-			(at 157.48 66.04 0)
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 157.48 66.04 0)
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 157.48 66.04 0)
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -7338,324 +3077,70 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 99.06 119.38 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9d0b24a4-8af9-48ef-958a-2d4bde8342e3")
-		(property "Reference" "C711"
-			(at 99.06 118.11 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 99.06 120.65 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C915760"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 99.06 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "30a0845a-600c-4d6d-841b-961542156336")
-		)
-		(pin "1"
-			(uuid "31be6f39-e5a8-4511-85c5-11fb70aa80e3")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C711")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C711")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "My Power Management:GND (Local)")
-		(at 175.26 124.46 0)
+		(at 182.88 109.22 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9d2a4d4a-7127-4760-b066-d651903a7da0")
-		(property "Reference" "GND12"
-			(at 175.26 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 175.26 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 175.26 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 175.26 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b23a77d3-b31d-4f46-aa9c-378d8eb5cddc")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND12")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND706")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:+V (Local)")
-		(at 175.26 55.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "9eb5e9c9-2c10-443f-bfc3-1e571ed04e96")
-		(property "Reference" "+V13"
-			(at 176.53 53.3399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "+V_{SUP}"
-			(at 175.26 52.705 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 175.26 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 175.26 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9dff1644-0123-4299-a3db-ee3c00fd1cb3")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V13")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V703")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:GND (Local)")
-		(at 182.88 101.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4928213-527d-4ba6-82a8-737ad76b0ec8")
 		(property "Reference" "GND10"
-			(at 182.88 101.6 0)
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 101.6 0)
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 101.6 0)
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 101.6 0)
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
-			(at 182.88 101.6 0)
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7678,15 +3163,19 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 134.62 66.04 0)
+		(at 134.62 73.66 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7d317b6-3d09-46b3-85fe-1e6e641e0320")
 		(property "Reference" "C702"
-			(at 134.62 64.77 0)
+			(at 134.62 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -7695,7 +3184,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 134.62 67.31 0)
+			(at 134.62 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -7704,75 +3195,91 @@
 			)
 		)
 		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 134.62 66.04 0)
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 134.62 66.04 0)
+		(property "Datasheet" ""
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 134.62 66.04 0)
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 134.62 66.04 0)
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 134.62 66.04 0)
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C915760"
-			(at 134.62 66.04 0)
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 134.62 66.04 0)
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 134.62 66.04 0)
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -7797,709 +3304,70 @@
 		)
 	)
 	(symbol
-		(lib_id "My Power Management:+V (Local)")
-		(at 114.3 55.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "b79dbbd0-5d63-49a3-860f-754f0b9e9e2d")
-		(property "Reference" "+V11"
-			(at 115.57 53.3399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 114.3 52.705 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 114.3 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ea0a4b7d-32e5-455f-8162-f5a9e2ba5c00")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V11")
-					(unit 1)
-				)
-			)
-			(project ""
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 170.18 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b90eb9f3-0d9d-499d-9ea1-bb9f91d249db")
-		(property "Reference" "C715"
-			(at 170.18 115.57 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 170.18 118.11 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C915760"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 170.18 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "9c73de97-abbe-4db0-8180-2d95ef5d9ad6")
-		)
-		(pin "1"
-			(uuid "f79765d4-97ea-4834-a086-9f3a14b7da79")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C715")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C715")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 119.38 152.4 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bc95ac62-d34f-460b-8027-15452db93c4d")
-		(property "Reference" "R704"
-			(at 118.11 152.4 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "5k1"
-			(at 119.38 152.4 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" "My Resistors:R_0201_Dense"
-			(at 119.38 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 119.38 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 119.38 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 119.38 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "AC0201FR-075K1L"
-			(at 119.38 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C226588"
-			(at 119.38 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
-			(at 119.38 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
-			(at 119.38 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7058a829-cc5e-467b-af16-6f495d15cfc6")
-		)
-		(pin "2"
-			(uuid "522cf934-0c8d-4c7e-b185-d7bb67f58f1c")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R704")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R704")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "My Power Management:GND (Local)")
-		(at 180.34 124.46 0)
+		(at 129.54 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c09a2969-06c8-47a2-aab6-2e6aa6ef2f98")
-		(property "Reference" "GND13"
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "964c7085-7daf-4af2-9f27-a331591b67bc")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND13")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND707")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:+V (Local)")
-		(at 208.28 127 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "cbb425ec-c9bc-4d7e-bebe-80fd58940448")
-		(property "Reference" "+V18"
-			(at 209.55 124.4599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "+V_{BAT}"
-			(at 208.28 123.825 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a92e7ce0-1261-44db-a32f-7bb843132eee")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V18")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V708")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:GND (Local)")
-		(at 167.64 73.66 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ccd07be8-c0a1-41d3-a999-e589a9991eac")
-		(property "Reference" "GND8"
-			(at 167.64 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 167.64 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 167.64 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "11260ff8-2774-4d6f-b749-916ee74978bf")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND8")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "GND702")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 162.56 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d4f4c318-7e62-45cc-9116-2dc17ecf45f7")
-		(property "Reference" "C704"
-			(at 162.56 64.77 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "22uF"
-			(at 162.56 67.31 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0603_Dense"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRM188C61E226ME01D"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29519229"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188C61E226ME01D/22528367"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188C61E226ME01D?qs=Z%252BL2brAPG1JcH41Chu2%252B6A%3D%3D"
-			(at 162.56 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e1119c23-740e-45ec-86d1-f1252b1d6f57")
-		)
-		(pin "2"
-			(uuid "01439f7d-8636-4826-a7ba-e926e0faef59")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C704")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C704")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:GND (Local)")
-		(at 134.62 73.66 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9522d44-79f9-4b2d-9816-d68843e77594")
 		(property "Reference" "GND7"
-			(at 134.62 73.66 0)
+			(at 129.54 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 73.66 0)
+			(at 129.54 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 73.66 0)
+			(at 129.54 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 73.66 0)
+			(at 129.54 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
-			(at 134.62 73.66 0)
+			(at 129.54 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8515,877 +3383,6 @@
 			(project "Combined"
 				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
 					(reference "GND701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 114.3 66.04 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ddd4fd6a-442c-4920-9ef6-7bdec59f3e35")
-		(property "Reference" "R701"
-			(at 113.03 66.04 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "5k1"
-			(at 114.3 66.04 90)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" "My Resistors:R_0201_Dense"
-			(at 114.3 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 114.3 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 114.3 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 114.3 66.04 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "AC0201FR-075K1L"
-			(at 114.3 66.04 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C226588"
-			(at 114.3 66.04 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
-			(at 114.3 66.04 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
-			(at 114.3 66.04 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4670df33-a02e-4ec5-ba15-5da3ecf7f340")
-		)
-		(pin "2"
-			(uuid "03d2ff60-9f5b-45d3-bceb-1a5eaebb75fc")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R701")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "R701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 167.64 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e336093f-61aa-49cc-a61a-b0623d29cef3")
-		(property "Reference" "C706"
-			(at 167.64 64.77 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "22uF"
-			(at 167.64 67.31 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0603_Dense"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRM188C61E226ME01D"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29519229"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188C61E226ME01D/22528367"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188C61E226ME01D?qs=Z%252BL2brAPG1JcH41Chu2%252B6A%3D%3D"
-			(at 167.64 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1a57ac1e-fffa-4342-b4a0-510a17da933f")
-		)
-		(pin "2"
-			(uuid "1f73c34b-99eb-4543-84ca-34a272439e7b")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C706")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C706")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 185.42 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e7dcaa1c-9c04-410f-87a6-2a084736d064")
-		(property "Reference" "C708"
-			(at 185.42 64.77 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "22uF"
-			(at 185.42 67.31 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0603_Dense"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRM188C61E226ME01D"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29519229"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188C61E226ME01D/22528367"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188C61E226ME01D?qs=Z%252BL2brAPG1JcH41Chu2%252B6A%3D%3D"
-			(at 185.42 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "606246b3-6947-4a66-b78a-f38657a7e2f9")
-		)
-		(pin "2"
-			(uuid "f11abcde-ee1a-469f-a8b7-52d2cca5d4fb")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C708")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C708")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:+V (Local)")
-		(at 238.76 124.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "e859bc13-5abc-45c3-a076-6fcb46285695")
-		(property "Reference" "+V17"
-			(at 240.03 121.9199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "+V_{BAT}"
-			(at 238.76 121.285 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.76 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "31c11537-d5fb-469d-9839-b64459dca825")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V17")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V707")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "My Power Management:+V (Local)")
-		(at 109.22 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "ea0024e1-53b6-49a4-92e7-f9ebe415f0d7")
-		(property "Reference" "+V19"
-			(at 110.49 137.1599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 109.22 136.525 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 109.22 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cef9469a-8ca8-4c55-94d9-fee55f111ed7")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V19")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "+V709")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PersonalSchematicSymbolLibrary:Oscillator-TriState-xxxMHz")
-		(at 114.3 119.38 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "eda4bc14-db88-4cda-a7b8-1b332f25a10f")
-		(property "Reference" "Y701"
-			(at 115.57 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "40MHz"
-			(at 134.62 115.4998 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "My Package_Leadless:Oscillator_SMD_Abracon_ASAAIG-4Pin_2.0x1.6mm"
-			(at 132.08 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://abracon.com/AIGOscillators/ASAAIG.pdf"
-			(at 111.76 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "-40℃~+125℃ 10mA 3.3V 40MHz CMOS SMD2016-4P Crystal Oscillators ROHS"
-			(at 114.3 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Abracon LLC"
-			(at 114.3 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "ASAAIG-40.000MHZ-K-C-S-T"
-			(at 114.3 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C1852570"
-			(at 114.3 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/abracon-llc/ASAAIG-40-000MHZ-K-C-S-T/11477038"
-			(at 114.3 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/ABRACON/ASAAIG-40.000MHZ-K-C-S-T?qs=wnTfsH77Xs6M9j%252BqMUnoiA%3D%3D"
-			(at 114.3 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "fc55784d-4d42-4d43-96c4-a8536b8ec4c4")
-		)
-		(pin "4"
-			(uuid "e7835c4a-3f06-45aa-96ef-61b6438256e1")
-		)
-		(pin "1"
-			(uuid "f569350a-6321-470d-900e-112f58a6cd7b")
-		)
-		(pin "3"
-			(uuid "ed14af95-21bf-4673-b80f-5140a7b4ea9e")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "Y701")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "Y701")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 175.26 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f478899c-9359-44b8-9a7a-c9745dbe1813")
-		(property "Reference" "C716"
-			(at 175.26 115.57 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 175.26 118.11 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0201_Dense"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C915760"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
-			(at 175.26 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "22e1a7ae-583d-48ca-8544-fd9157b4d0d8")
-		)
-		(pin "1"
-			(uuid "e5bd3263-7053-4aef-9ffd-caf013ee44eb")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C716")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C716")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 180.34 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "faad52fd-4ebb-4b96-b9ac-4e58197b2631")
-		(property "Reference" "C707"
-			(at 180.34 64.77 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "22uF"
-			(at 180.34 67.31 0)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "My Capacitors:C_0603_Dense"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number" "GRM188C61E226ME01D"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29519229"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM188C61E226ME01D/22528367"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188C61E226ME01D?qs=Z%252BL2brAPG1JcH41Chu2%252B6A%3D%3D"
-			(at 180.34 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3d37fcaf-ff05-4d1f-ad4e-2b8c4000a461")
-		)
-		(pin "2"
-			(uuid "bb06a2b4-2596-40c7-a9f2-7f6ae3d2409e")
-		)
-		(instances
-			(project "ESP32-S3_WLED_UnderGlow_Hat"
-				(path "/67f7b1e1-e87f-421a-8424-bb26889ab157/a04a4bdb-30b7-44d7-ac1c-f847f02e7058/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C707")
-					(unit 1)
-				)
-			)
-			(project "Combined"
-				(path "/e2a05503-89d3-4ba4-a13a-47975b80c1a9/a1dada9a-cfeb-419e-967d-cc71aad72f38/540fc2fe-cab2-4369-b83c-552d75db3d4a"
-					(reference "C707")
 					(unit 1)
 				)
 			)
