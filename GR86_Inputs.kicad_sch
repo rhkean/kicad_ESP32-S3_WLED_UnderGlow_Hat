@@ -3062,7 +3062,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 243.84 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +3117,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
+		(property "Manufacturer Part Number" "GRM033R61C105ME15D"
 			(at 243.84 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3128,7 +3128,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C915760"
+		(property "LCSC" "C335102"
 			(at 243.84 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3139,7 +3139,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM033R61C105ME15D/10326307"
 			(at 243.84 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3150,7 +3150,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM033R61C105ME15D?qs=u16ybLDytRZR0II5ummfwQ%3D%3D"
 			(at 243.84 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5081,7 +5081,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 256.54 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5136,7 +5136,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
+		(property "Manufacturer Part Number" "GRM033R61C105ME15D"
 			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5147,7 +5147,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C915760"
+		(property "LCSC" "C335102"
 			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5158,7 +5158,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM033R61C105ME15D/10326307"
 			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5169,7 +5169,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM033R61C105ME15D?qs=u16ybLDytRZR0II5ummfwQ%3D%3D"
 			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)

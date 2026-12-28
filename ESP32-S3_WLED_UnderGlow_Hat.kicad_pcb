@@ -5868,7 +5868,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 0 1 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5920,7 +5920,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
+		(property "Manufacturer Part Number" "GRM033R61C105ME15D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5933,7 +5933,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C915760"
+		(property "LCSC" "C335102"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5946,7 +5946,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM033R61C105ME15D/10326307"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5959,7 +5959,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM033R61C105ME15D?qs=u16ybLDytRZR0II5ummfwQ%3D%3D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9304,7 +9304,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 0 1 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9356,7 +9356,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
+		(property "Manufacturer Part Number" "GRM033R61C105ME15D"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9369,7 +9369,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C915760"
+		(property "LCSC" "C335102"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9382,7 +9382,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM033R61C105ME15D/10326307"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9395,7 +9395,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM033R61C105ME15D?qs=u16ybLDytRZR0II5ummfwQ%3D%3D"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13843,7 +13843,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "470R"
+		(property "Value" "33R"
 			(at 0 1 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13895,7 +13895,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-07470RL"
+		(property "Manufacturer Part Number" "AC0201FR-0733RL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13908,7 +13908,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226558"
+		(property "LCSC" "C226514"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13921,7 +13921,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-07470RL/5894660"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13934,7 +13934,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-07470RL?qs=NgbZBzc1CyHiuSAFKqzYpg%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
