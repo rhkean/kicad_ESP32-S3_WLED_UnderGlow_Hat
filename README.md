@@ -88,7 +88,8 @@ These numbers are for a Pico **v2.0**.
 The Hat and Pico can stack on a Dig-Uno V4, but some header pins also connect to parts of the V4. The schematic marks these with `V4:` labels next to the header.
 
 - **LED 1** uses the V4's button pin. Do not wire a button to it.
-- The V4's **Q1 to Q4** pins share header pins with signals used here. Leave those V4 outputs unused.
+- The V4's **Q1 and Q2** pins are used by the Hat's 12 V outputs: Q1 for the interior light and Q2 for the relay.
+- The V4's **Q3 and Q4** pins are shared with two LED outputs. If you need Q3, the Hat's LED 6 cannot be used. If you need Q4, LED 4 cannot be used.
 - Check that the V4's terminal block fits under the Hat before stacking.
 
 This combination has not been tested.
@@ -109,7 +110,7 @@ This combination has not been tested.
 ### Grounds
 
 - **GND:** main ground.
-- <a id="gnd0"></a>**GND0:** relay return only. It runs on its own copper to header pin 31 and is not connected to GND on the Hat or the Pico. The board below, or your wiring, must connect pin 31 to ground, or the relay will not work.
+- <a id="gnd0"></a>**GND0:** relay return only. It runs on its own copper to header pin 31 and is intentionally not connected to GND on the Hat or the Pico. The board below, or your wiring, must connect pin 31 to ground, or the relay will not work.
 - **GND2:** local ground for the two 12 V switches. It connects to GND through R914 and D912, which protect the switches if the battery is connected backwards.
 - **GND3:** audio ground, joined to GND at NT801.
 
